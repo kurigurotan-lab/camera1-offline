@@ -1,0 +1,613 @@
+enter input filename > enter output filename > enter output filename > Reading arguments is done. 
+Check Xres by gI::Math::CheckXres. It sometimes fails in integrating due to its range and parameters.
+-1.89139 -0.478255 3.9648
+number of events = 7502
+Start event loop...
+nevent = 0
+edep0 2.85471 E, px, py, pz 0.421324 -0.418699 -0.041258 -0.0224226
+edep0 1.09115 E, px, py, pz 2.00484 -0.525295 -0.369687 1.89915
+edep0 0.785822 edep0 1.38925 E, px, py, pz 1.37465 -0.356137 -0.0303373 1.32737
+edep0 0.0321361 E, px, py, pz 3.52574 0.605114 0.245015 3.46477
+edep0 0.298163 edep0 3.4678 E, px, py, pz 0.233278 -0.141341 0.00970757 -0.18533
+E, px, py, pz 0.226152 -0.178594 -0.0472622 -0.130442
+edep0 0.877431 edep0 0.293851 E, px, py, pz 0.359048 0.35004 -0.0202722 -0.0773113
+E, px, py, pz 0.319002 0.260851 -0.183244 0.0118726
+E, px, py, pz 0.314287 0.288138 -0.124575 -0.0152926
+E, px, py, pz 0.232187 0.0876215 -0.0708871 0.202999
+E, px, py, pz 0.167752 0.15585 0.058882 -0.0196023
+E, px, py, pz 0.10484 -0.0748411 -0.056771 -0.0465534
+E, px, py, pz 0.0780786 0.0429836 -0.0164232 0.063079
+E, px, py, pz 0.0688051 -0.00379479 -0.0682643 -0.00772802
+E, px, py, pz 0.0638044 -0.0180384 -0.0239434 -0.0563235
+E, px, py, pz 0.0613048 -0.0458576 0.00684025 -0.0401071
+E, px, py, pz 0.0606194 -0.0319956 -0.011291 -0.0502345
+E, px, py, pz 0.0575587 0.019416 0.00271518 -0.054117
+E, px, py, pz 0.0496524 -0.0495934 -0.00121074 -0.00209678
+E, px, py, pz 0.0493489 -0.0467349 -0.0146076 0.00614644
+edep0 3.32096 E, px, py, pz 0.398347 0.171329 -0.0633161 0.354003
+edep0 2.98657 E, px, py, pz 0.283462 -0.233796 0.102393 -0.123312
+edep0 3.64176 E, px, py, pz 0.218762 0.0135918 -0.218078 -0.0106832
+E, px, py, pz 0.142767 -0.109222 0.0301394 -0.0868595
+edep0 3.40716 E, px, py, pz 0.40907 0.354909 0.0150516 -0.202857
+edep0 1.09723 E, px, py, pz 2.23366 0.0689258 1.17205 1.9002
+edep0 0.137829 E, px, py, pz 3.31971 0.246705 -0.38583 3.28797
+edep0 0.880426 edep0 3.68606 E, px, py, pz 0.290334 -0.00200204 0.245513 -0.154963
+E, px, py, pz 0.137098 0.032194 -0.119452 0.0590804
+E, px, py, pz 0.13643 0.0542162 -0.11814 0.041433
+E, px, py, pz 0.0882397 -0.0205012 0.085488 -0.00759945
+E, px, py, pz 0.0684491 0.0235108 -0.0585016 0.0266474
+E, px, py, pz 0.0548646 -0.0535892 -0.0112714 -0.00335784
+E, px, py, pz 0.0498617 0.00743581 -0.046742 0.0156869
+E, px, py, pz 0.0453287 0.0199429 -0.0115083 -0.0390452
+E, px, py, pz 0.0444264 0.0434066 -0.00913536 -0.00247374
+E, px, py, pz 0.0373565 -0.0308193 -0.0202704 -0.0058981
+E, px, py, pz 0.0333131 0.0138706 0.0292293 0.00793861
+E, px, py, pz 0.0295442 -0.0243465 -0.0167203 0.000735748
+E, px, py, pz 0.027082 0.0100648 0.0151356 -0.020076
+edep0 0.874131 E, px, py, pz 0.394586 0.137199 -0.353912 -0.107799
+E, px, py, pz 0.17674 -0.00157453 0.0707948 0.161934
+E, px, py, pz 0.122638 0.111078 0.0401296 -0.0330351
+E, px, py, pz 0.117282 0.0575825 0.086948 -0.0536594
+E, px, py, pz 0.104923 -0.0316342 -0.0046842 -0.099931
+E, px, py, pz 0.0765789 -0.0297168 -0.0134076 0.0692927
+E, px, py, pz 0.0620608 -0.0295132 -0.00845427 -0.0539355
+E, px, py, pz 0.0583726 -0.0484958 0.0130352 0.0297591
+E, px, py, pz 0.0567001 -0.0442336 -0.0307464 0.0176903
+edep0 0.0162379 E, px, py, pz 3.21692 -0.0476997 0.773659 3.12214
+E, px, py, pz 1.77005 -0.783871 -0.0460061 1.58635
+E, px, py, pz 1.63318 -0.87944 0.2584 1.35169
+E, px, py, pz 0.344803 0.0309113 0.32233 -0.118477
+No. compton is 5
+Probability of 1-th interaction is 0.466996
+Probability of 2-th interaction is 0.317872
+0 1 2 3 4 (prob, max prob, ln prob)0.148445 0.148445 -1.90754
+Probability of 1-th interaction is 0.998459
+Probability of 2-th interaction is 0.00662436
+0 1 2 4 3 (prob, max prob, ln prob)0.00661415 0.148445 -5.01854
+Probability of 1-th interaction is 0.124796
+Probability of 2-th interaction is 0.1834
+0 1 3 2 4 (prob, max prob, ln prob)0.0228876 0.148445 -3.77716
+Probability of 1-th interaction is 0.0785398
+Probability of 2-th interaction is 1.82685e-53
+0 1 3 4 2 (prob, max prob, ln prob)1.43481e-54 0.148445 -123.979
+Probability of 1-th interaction is 1.48431e-52
+Probability of 2-th interaction is 0.763173
+0 1 4 2 3 (prob, max prob, ln prob)1.13279e-52 0.148445 -119.61
+Probability of 1-th interaction is 1.60127e-43
+Probability of 2-th interaction is 0.322047
+0 1 4 3 2 (prob, max prob, ln prob)5.15685e-44 0.148445 -99.6734
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 2 1 3 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 2 1 4 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 2 3 1 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 2 3 4 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 2 4 1 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 2 4 3 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 3 1 2 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 3 1 4 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 3 2 1 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 3 2 4 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 3 4 1 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 3 4 2 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 4 1 2 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 4 1 3 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 4 2 1 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 4 2 3 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 4 3 1 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+0 4 3 2 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 0 2 3 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 0 2 4 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 0 3 2 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 0 3 4 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 0 4 2 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 0 4 3 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 2 0 3 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 2 0 4 3 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0.592439
+Probability of 2-th interaction is 7.24939e-06
+1 2 3 0 4 (prob, max prob, ln prob)4.29482e-06 0.148445 -12.3581
+Probability of 1-th interaction is 0.831309
+Probability of 2-th interaction is 0.0161265
+1 2 3 4 0 (prob, max prob, ln prob)0.0134061 0.148445 -4.31205
+Probability of 1-th interaction is 0.0419042
+Probability of 2-th interaction is 8.39407e-06
+1 2 4 0 3 (prob, max prob, ln prob)3.51747e-07 0.148445 -14.8604
+Probability of 1-th interaction is 0.0275404
+Probability of 2-th interaction is 0.862562
+1 2 4 3 0 (prob, max prob, ln prob)0.0237553 0.148445 -3.73995
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 3 0 2 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 3 0 4 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 3 2 0 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 3 2 4 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 3 4 0 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 3 4 2 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 4 0 2 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 4 0 3 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 4 2 0 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 4 2 3 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 4 3 0 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+1 4 3 2 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 0 1 3 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 0 1 4 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 0 3 1 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 0 3 4 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 0 4 1 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 0 4 3 1 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0
+Probability of 2-th interaction is 0.0499412
+2 1 0 3 4 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0
+Probability of 2-th interaction is 3.82266e-66
+2 1 0 4 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 1 3 0 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 1 3 4 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 1 4 0 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 1 4 3 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 3 0 1 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 3 0 4 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 3 1 0 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 3 1 4 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 3 4 0 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 3 4 1 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 4 0 1 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 4 0 3 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 4 1 0 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 4 1 3 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 4 3 0 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+2 4 3 1 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 0 1 2 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 0 1 4 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 0 2 1 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 0 2 4 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 0 4 1 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 0 4 2 1 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0
+Probability of 2-th interaction is 0.994067
+3 1 0 2 4 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0
+Probability of 2-th interaction is 2.22873e-59
+3 1 0 4 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 1 2 0 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 1 2 4 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 1 4 0 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 1 4 2 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 2 0 1 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 2 0 4 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 2 1 0 4 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 2 1 4 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 2 4 0 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 2 4 1 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 4 0 1 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 4 0 2 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 4 1 0 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 4 1 2 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 4 2 0 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+3 4 2 1 0 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+4 0 1 2 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+4 0 1 3 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+4 0 2 1 3 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+4 0 2 3 1 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+4 0 3 1 2 (prob, max prob, ln prob)0 0.148445 -inf
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+This order does not satisfy the energy conservation for the estimated E0 and the energy depositions.
+4 0 3 2 1 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0
+Probability of 2-th interaction is 0.577511
+4 1 0 2 3 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0
+Probability of 2-th interaction is 0.114262
+4 1 0 3 2 (prob, max prob, ln prob)0 0.148445 -inf
+4 1 2 0 3 (prob, max prob, ln prob)0 0.148445 -inf
+4 1 2 3 0 (prob, max prob, ln prob)0 0.148445 -inf
+4 1 3 0 2 (prob, max prob, ln prob)0 0.148445 -inf
+4 1 3 2 0 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0
+Probability of 2-th interaction is 0.552713
+4 2 0 1 3 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0
+Probability of 2-th interaction is 0
+4 2 0 3 1 (prob, max prob, ln prob)0 0.148445 -inf
+Probability of 1-th interaction is 0.594524
+Probability of 2-th interaction is 6.82683e-21
+4 2 1 0 3 (prob, max prob, ln prob)4.05871e-21 0.148445 -46.9534
+Probability of 1-th interaction is 4.8968e-05
+Probability of 2-th interaction is 3.60338e-07
+4 2 1 3 0 (prob, max prob, ln prob)1.7645e-11 0.148445 -24.7606
+4 2 3 0 1 (prob, max prob, ln prob)0 0.148445 -inf
+4 2 3 1 0 (prob, max prob, ln prob)0 0.148445 -inf
+4 3 0 1 2 (prob, max prob, ln prob)0 0.148445 -inf
+4 3 0 2 1 (prob, max prob, ln prob)0 0.148445 -inf
+4 3 1 0 2 (prob, max prob, ln prob)0 0.148445 -inf
+4 3 1 2 0 (prob, max prob, ln prob)0 0.148445 -inf
+4 3 2 0 1 (prob, max prob, ln prob)0 0.148445 -inf
+4 3 2 1 0 (prob, max prob, ln prob)0 0.148445 -inf
+01234
+01234
+The resulting order is correct? (bool) :1
+edep0 2.9948 E, px, py, pz 0.837148 0.504931 0.593442 0.306086
+E, px, py, pz 0.261107 -0.237078 0.0970289 -0.0505605
+E, px, py, pz 0.241454 -0.21223 -0.0293819 -0.111332
+E, px, py, pz 0.209551 -0.173869 -0.10511 0.051313
+E, px, py, pz 0.117828 0.0907794 0.0402918 -0.0633963
+E, px, py, pz 0.095356 0.0107279 -0.0889908 -0.0325319
+E, px, py, pz 0.0936152 0.00770426 -0.063831 -0.0680445
+E, px, py, pz 0.0812823 -0.0776776 -0.023071 -0.00638215
+E, px, py, pz 0.0718084 0.0134292 -0.0700961 -0.00791471
+E, px, py, pz 0.0709135 0.036686 -0.0602252 0.00746874
+E, px, py, pz 0.0694448 0.0257219 -0.0581104 -0.0280027
+E, px, py, pz 0.0606217 0.0541088 0.027328 -0.000641551
+E, px, py, pz 0.0601425 0.0512811 0.0214379 0.0229735
+E, px, py, pz 0.0486887 -0.0414392 -0.0143214 -0.0211726
+E, px, py, pz 0.0458714 -0.0346131 -0.00211811 0.0300272
+edep0 3.62002 E, px, py, pz 0.30167 -0.18913 0.180079 -0.151017
+edep0 1.44995 E, px, py, pz 2.05794 0.266426 -1.29749 1.575
+edep0 3.59869 E, px, py, pz 0.336315 0.15427 0.233266 0.186804
+E, px, py, pz 0.255747 0.255179 0.0170184 0.000920748
+E, px, py, pz 0.20509 0.113897 -0.159488 0.0604373
+E, px, py, pz 0.12923 0.0582907 0.114201 -0.0161466
+E, px, py, pz 0.108966 0.0457381 -0.00857457 -0.0985297
+E, px, py, pz 0.0828492 0.0010029 0.079091 0.0246497
+E, px, py, pz 0.0787609 0.0235822 0.0672835 -0.0334677
+E, px, py, pz 0.0782039 0.0224803 0.0741217 -0.0107917
+edep0 0.235187 E, px, py, pz 2.40732 -0.717604 -0.387809 2.26491
+E, px, py, pz 0.41868 0.360799 0.162293 0.137034
+E, px, py, pz 0.336723 0.179108 -0.0238437 0.284138
+No. compton is 4
+Probability of 1-th interaction is 0.607033
+0 1 2 3 (prob, max prob, ln prob)0.607033 0.607033 -0.499173
+Probability of 1-th interaction is 0.144991
+0 1 3 2 (prob, max prob, ln prob)0.144991 0.607033 -1.93108
+0 2 1 3 (prob, max prob, ln prob)0 0.607033 -inf
+0 2 3 1 (prob, max prob, ln prob)0 0.607033 -inf
+0 3 1 2 (prob, max prob, ln prob)0 0.607033 -inf
+0 3 2 1 (prob, max prob, ln prob)0 0.607033 -inf
+1 0 2 3 (prob, max prob, ln prob)0 0.607033 -inf
+1 0 3 2 (prob, max prob, ln prob)0 0.607033 -inf
+1 2 0 3 (prob, max prob, ln prob)0 0.607033 -inf
+Probability of 1-th interaction is 0.00331881
+1 2 3 0 (prob, max prob, ln prob)0.00331881 0.607033 -5.70815
+1 3 0 2 (prob, max prob, ln prob)0 0.607033 -inf
+1 3 2 0 (prob, max prob, ln prob)0 0.607033 -inf
+2 0 1 3 (prob, max prob, ln prob)0 0.607033 -inf
+2 0 3 1 (prob, max prob, ln prob)0 0.607033 -inf
+Probability of 1-th interaction is 0.781671
+2 1 0 3 (prob, max prob, ln prob)0.781671 0.781671 -0.246321
+2 1 3 0 (prob, max prob, ln prob)0 0.781671 -inf
+2 3 0 1 (prob, max prob, ln prob)0 0.781671 -inf
+2 3 1 0 (prob, max prob, ln prob)0 0.781671 -inf
+3 0 1 2 (prob, max prob, ln prob)0 0.781671 -inf
+3 0 2 1 (prob, max prob, ln prob)0 0.781671 -inf
+Probability of 1-th interaction is 0.752456
+3 1 0 2 (prob, max prob, ln prob)0.752456 0.781671 -0.284413
+3 1 2 0 (prob, max prob, ln prob)0 0.781671 -inf
+3 2 0 1 (prob, max prob, ln prob)0 0.781671 -inf
+3 2 1 0 (prob, max prob, ln prob)0 0.781671 -inf
+0123
+2103
+The resulting order is correct? (bool) :0
+edep0 2.10586 edep0 3.70518 edep0 1.98801 E, px, py, pz 1.40988 -0.72313 -0.142777 1.20185
+edep0 2.56643 E, px, py, pz 0.58697 0.290015 -0.400302 0.316518
+E, px, py, pz 0.433517 0.240814 0.0192831 0.359964
+E, px, py, pz 0.383644 0.133172 0.2153 0.28826
+E, px, py, pz 0.339819 0.278088 0.0951827 0.170539
+No. compton is 5
+Probability of 1-th interaction is 0.981181
+Probability of 2-th interaction is 0.953956
+0 1 2 3 4 (prob, max prob, ln prob)0.936004 0.936004 -0.066136
+Probability of 1-th interaction is 0.854944
+Probability of 2-th interaction is 8.44514e-18
+0 1 2 4 3 (prob, max prob, ln prob)7.22012e-18 0.936004 -39.4697
+Probability of 1-th interaction is 4.49481e-225
+Probability of 2-th interaction is 1.51675e-11
+0 1 3 2 4 (prob, max prob, ln prob)6.81752e-236 0.936004 -541.491
+Probability of 1-th interaction is 2.7381e-19
+Probability of 2-th interaction is 1.76249e-201
+0 1 3 4 2 (prob, max prob, ln prob)4.82589e-220 0.936004 -504.995
+Probability of 1-th interaction is 0
+Probability of 2-th interaction is 1.35318e-31
+0 1 4 2 3 (prob, max prob, ln prob)0 0.936004 -inf
+Probability of 1-th interaction is 9.83127e-131
+Probability of 2-th interaction is 0.293474
+0 1 4 3 2 (prob, max prob, ln prob)2.88522e-131 0.936004 -300.579
+0 2 1 3 4 (prob, max prob, ln prob)0 0.936004 -inf
+0 2 1 4 3 (prob, max prob, ln prob)0 0.936004 -inf
+0 2 3 1 4 (prob, max prob, ln prob)0 0.936004 -inf
+0 2 3 4 1 (prob, max prob, ln prob)0 0.936004 -inf
+0 2 4 1 3 (prob, max prob, ln prob)0 0.936004 -inf
+0 2 4 3 1 (prob, max prob, ln prob)0 0.936004 -inf
+0 3 1 2 4 (prob, max prob, ln prob)0 0.936004 -inf
+0 3 1 4 2 (prob, max prob, ln prob)0 0.936004 -inf
+0 3 2 1 4 (prob, max prob, ln prob)0 0.936004 -inf
+0 3 2 4 1 (prob, max prob, ln prob)0 0.936004 -inf
+0 3 4 1 2 (prob, max prob, ln prob)0 0.936004 -inf
+0 3 4 2 1 (prob, max prob, ln prob)0 0.936004 -inf
+0 4 1 2 3 (prob, max prob, ln prob)0 0.936004 -inf
+0 4 1 3 2 (prob, max prob, ln prob)0 0.936004 -inf
+0 4 2 1 3 (prob, max prob, ln prob)0 0.936004 -inf
+0 4 2 3 1 (prob, max prob, ln prob)0 0.936004 -inf
+0 4 3 1 2 (prob, max prob, ln prob)0 0.936004 -inf
+0 4 3 2 1 (prob, max prob, ln prob)0 0.936004 -inf
+Probability of 1-th interaction is 0.289168
+Probability of 2-th interaction is 0.451775
+1 0 2 3 4 (prob, max prob, ln prob)0.130639 0.936004 -2.03532
+Probability of 1-th interaction is 0.439743
+Probability of 2-th interaction is 0.13161
+1 0 2 4 3 (prob, max prob, ln prob)0.0578746 0.936004 -2.84948
+Probability of 1-th interaction is 0.00218122
+Probability of 2-th interaction is 0.273556
+1 0 3 2 4 (prob, max prob, ln prob)0.000596685 0.936004 -7.42412
+Probability of 1-th interaction is 0.978302
+Probability of 2-th interaction is 0.0258399
+1 0 3 4 2 (prob, max prob, ln prob)0.0252792 0.936004 -3.67777
+Probability of 1-th interaction is 0.00187118
+Probability of 2-th interaction is 0.281966
+1 0 4 2 3 (prob, max prob, ln prob)0.000527609 0.936004 -7.54716
+Probability of 1-th interaction is 0.0232139
+Probability of 2-th interaction is 0.531906
+1 0 4 3 2 (prob, max prob, ln prob)0.0123476 0.936004 -4.39429
+1 2 0 3 4 (prob, max prob, ln prob)0 0.936004 -inf
+1 2 0 4 3 (prob, max prob, ln prob)0 0.936004 -inf
+1 2 3 0 4 (prob, max prob, ln prob)0 0.936004 -inf
+1 2 3 4 0 (prob, max prob, ln prob)0 0.936004 -inf
+1 2 4 0 3 (prob, max prob, ln prob)0 0.936004 -inf
+1 2 4 3 0 (prob, max prob, ln prob)0 0.936004 -inf
+1 3 0 2 4 (prob, max prob, ln prob)0 0.936004 -inf
+1 3 0 4 2 (prob, max prob, ln prob)0 0.936004 -inf
+1 3 2 0 4 (prob, max prob, ln prob)0 0.936004 -inf
+1 3 2 4 0 (prob, max prob, ln prob)0 0.936004 -inf
+1 3 4 0 2 (prob, max prob, ln prob)0 0.936004 -inf
+1 3 4 2 0 (prob, max prob, ln prob)0 0.936004 -inf
+1 4 0 2 3 (prob, max prob, ln prob)0 0.936004 -inf
+1 4 0 3 2 (prob, max prob, ln prob)0 0.936004 -inf
+1 4 2 0 3 (prob, max prob, ln prob)0 0.936004 -inf
+1 4 2 3 0 (prob, max prob, ln prob)0 0.936004 -inf
+1 4 3 0 2 (prob, max prob, ln prob)0 0.936004 -inf
+1 4 3 2 0 (prob, max prob, ln prob)0 0.936004 -inf
+2 0 1 3 4 (prob, max prob, ln prob)0 0.936004 -inf
+2 0 1 4 3 (prob, max prob, ln prob)0 0.936004 -inf
+2 0 3 1 4 (prob, max prob, ln prob)0 0.936004 -inf
+2 0 3 4 1 (prob, max prob, ln prob)0 0.936004 -inf
+2 0 4 1 3 (prob, max prob, ln prob)0 0.936004 -inf
+2 0 4 3 1 (prob, max prob, ln prob)0 0.936004 -inf
+2 1 0 3 4 (prob, max prob, ln prob)0 0.936004 -inf
+2 1 0 4 3 (prob, max prob, ln prob)0 0.936004 -inf
+2 1 3 0 4 (prob, max prob, ln prob)0 0.936004 -inf
+2 1 3 4 0 (prob, max prob, ln prob)0 0.936004 -inf
+2 1 4 0 3 (prob, max prob, ln prob)0 0.936004 -inf
+2 1 4 3 0 (prob, max prob, ln prob)0 0.936004 -inf
+2 3 0 1 4 (prob, max prob, ln prob)0 0.936004 -inf
+2 3 0 4 1 (prob, max prob, ln prob)0 0.936004 -inf
+2 3 1 0 4 (prob, max prob, ln prob)0 0.936004 -inf
+2 3 1 4 0 (prob, max prob, ln prob)0 0.936004 -inf
+2 3 4 0 1 (prob, max prob, ln prob)0 0.936004 -inf
+2 3 4 1 0 (prob, max prob, ln prob)0 0.936004 -inf
+2 4 0 1 3 (prob, max prob, ln prob)0 0.936004 -inf
+2 4 0 3 1 (prob, max prob, ln prob)0 0.936004 -inf
+2 4 1 0 3 (prob, max prob, ln prob)0 0.936004 -inf
+2 4 1 3 0 (prob, max prob, ln prob)0 0.936004 -inf
+2 4 3 0 1 (prob, max prob, ln prob)0 0.936004 -inf
+2 4 3 1 0 (prob, max prob, ln prob)0 0.936004 -inf
+3 0 1 2 4 (prob, max prob, ln prob)0 0.936004 -inf
+3 0 1 4 2 (prob, max prob, ln prob)0 0.936004 -inf
+3 0 2 1 4 (prob, max prob, ln prob)0 0.936004 -inf
+3 0 2 4 1 (prob, max prob, ln prob)0 0.936004 -inf
+3 0 4 1 2 (prob, max prob, ln prob)0 0.936004 -inf
+3 0 4 2 1 (prob, max prob, ln prob)0 0.936004 -inf
+3 1 0 2 4 (prob, max prob, ln prob)0 0.936004 -inf
+3 1 0 4 2 (prob, max prob, ln prob)0 0.936004 -inf
+3 1 2 0 4 (prob, max prob, ln prob)0 0.936004 -inf
+3 1 2 4 0 (prob, max prob, ln prob)0 0.936004 -inf
+3 1 4 0 2 (prob, max prob, ln prob)0 0.936004 -inf
+3 1 4 2 0 (prob, max prob, ln prob)0 0.936004 -inf
+3 2 0 1 4 (prob, max prob, ln prob)0 0.936004 -inf
+3 2 0 4 1 (prob, max prob, ln prob)0 0.936004 -inf
+3 2 1 0 4 (prob, max prob, ln prob)0 0.936004 -inf
+3 2 1 4 0 (prob, max prob, ln prob)0 0.936004 -inf
+3 2 4 0 1 (prob, max prob, ln prob)0 0.936004 -inf
+3 2 4 1 0 (prob, max prob, ln prob)0 0.936004 -inf
+3 4 0 1 2 (prob, max prob, ln prob)0 0.936004 -inf
+3 4 0 2 1 (prob, max prob, ln prob)0 0.936004 -inf
+3 4 1 0 2 (prob, max prob, ln prob)0 0.936004 -inf
+3 4 1 2 0 (prob, max prob, ln prob)0 0.936004 -inf
+3 4 2 0 1 (prob, max prob, ln prob)0 0.936004 -inf
+3 4 2 1 0 (prob, max prob, ln prob)0 0.936004 -inf
+4 0 1 2 3 (prob, max prob, ln prob)0 0.936004 -inf
+4 0 1 3 2 (prob, max prob, ln prob)0 0.936004 -inf
+4 0 2 1 3 (prob, max prob, ln prob)0 0.936004 -inf
+4 0 2 3 1 (prob, max prob, ln prob)0 0.936004 -inf
+4 0 3 1 2 (prob, max prob, ln prob)0 0.936004 -inf
+4 0 3 2 1 (prob, max prob, ln prob)0 0.936004 -inf
+4 1 0 2 3 (prob, max prob, ln prob)0 0.936004 -inf
+4 1 0 3 2 (prob, max prob, ln prob)0 0.936004 -inf
+4 1 2 0 3 (prob, max prob, ln prob)0 0.936004 -inf
+4 1 2 3 0 (prob, max prob, ln prob)0 0.936004 -inf
+4 1 3 0 2 (prob, max prob, ln prob)0 0.936004 -inf
+4 1 3 2 0 (prob, max prob, ln prob)0 0.936004 -inf
+4 2 0 1 3 (prob, max prob, ln prob)0 0.936004 -inf
+4 2 0 3 1 (prob, max prob, ln prob)0 0.936004 -inf
+4 2 1 0 3 (prob, max prob, ln prob)0 0.936004 -inf
+4 2 1 3 0 (prob, max prob, ln prob)0 0.936004 -inf
+4 2 3 0 1 (prob, max prob, ln prob)0 0.936004 -inf
+4 2 3 1 0 (prob, max prob, ln prob)0 0.936004 -inf
+4 3 0 1 2 (prob, max prob, ln prob)0 0.936004 -inf
+4 3 0 2 1 (prob, max prob, ln prob)0 0.936004 -inf
+4 3 1 0 2 (prob, max prob, ln prob)0 0.936004 -inf
+4 3 1 2 0 (prob, max prob, ln prob)0 0.936004 -inf
+4 3 2 0 1 (prob, max prob, ln prob)0 0.936004 -inf
+4 3 2 1 0 (prob, max prob, ln prob)0 0.936004 -inf
+01234
+01234
+The resulting order is correct? (bool) :1

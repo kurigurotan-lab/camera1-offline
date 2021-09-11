@@ -1,0 +1,31 @@
+/*
+Author: Hideaki Katagiri 22/3/2021
+
+Encapsulate gI::FiberCamera1 routines.
+
+*/
+
+#include <iostream>
+#include <vector>
+
+#include "TH2D.h"
+
+#include "gIfiber_camera1.h"
+#include "Rtypes.h"
+
+void gI::FiberCamera1::SetBranch(TTree *tree){
+  fTree=tree; 
+  //// set branches            
+  fPe = 0;
+  fTree->SetBranchAddress("pe",&fPe);
+}
+
+void gI::FiberCamera1::CreateRawImage(TH2D *himage,TString name,TString title){
+  if (title == "") title = name;
+  himage=new TH2D(name,title,8,0,8,8,0,8 );
+  for (Int_t ich=0;ich < 64 ; ich++) {
+    Double_t x= (Double_t) (ich % 8) + 0.5 ;
+    Double_t y= (Double_t) (ich - (ich % 8))/8 + 0.5;
+    himage->Fill(x,y,fPe->at(ich));
+  }
+}

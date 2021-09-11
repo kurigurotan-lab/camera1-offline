@@ -1,0 +1,53 @@
+#
+# Macro file for particle gun
+#
+
+# gps Geant4 General Particle Source 
+# https://geant4.web.cern.ch/geant4/UserDocumentation/UsersGuides/ForApplicationDeveloper/html/ch02s07.html
+# set of number of particles to be shot
+/gps/number 1
+
+# select particle type
+#/gps/particle proton
+#/gps/particle pi+
+#/gps/particle e-
+/gps/particle gamma
+
+# set kinetic energy
+#/gps/energy 0.662 MeV
+/gps/energy 4.438 MeV # carbon deexcitation see e.g. Kozlovsky, Murphy & Ramaty (2002) 
+#/gps/energy 6.129 MeV # oxogen deexcitation
+
+# set direction
+/gps/direction 0. 0. 1.
+
+#/gps/ang/type iso
+#/gps/ang/mintheta 175. deg
+#gnuplot> print atan(3.5*1.4/30./2.)*180./pi
+#4.66879430127719 => 5deg
+#/gps/ang/maxtheta 180. deg
+# set initial position
+#/gps/position 0.0001 0.0001 -1. cm # at the pixel of (x,y,z)=(0.01,0.01,0)
+/gps/position 0. 0. -1. cm
+
+/ana/verbose 0
+
+# set range
+#/run/setCut 0.1 mm
+# Material : PMMA
+# Range cuts        :  gamma  100 um     e-  100 um     e+  100 um  proton 100 um 
+# Energy thresholds :  gamma  1.1173 keV    e-  93.0104 keV    e+  91.7686 keV #proton 10 keV
+#/run/setCut 0.01 mm
+# Material : PMMA
+# Range cuts        :  gamma  10 um     e-  10 um     e+  10 um  proton 10 um 
+# Energy thresholds :  gamma  990 eV     e-  18.2368 keV    e+  17.8256 keV proton 1 keV
+
+/run/setCut 0.01 mm # to save disk space and CPU time, it is enough for fiber studies
+
+#Index : 1     used in the geometry : Yes
+# Material : Polystyrene
+# Range cuts        :  gamma  1 um     e-  1 um     e+  1 um  proton 1 um 
+# Energy thresholds :  gamma  990 eV     e-  990 eV     e+  990 eV  proton 100 eV 
+
+
+

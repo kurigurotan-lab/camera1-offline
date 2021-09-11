@@ -1,0 +1,80 @@
+Offline quick analysis program for the fiber camera 1.
+Created by H. Katagiri (Ibaraki Univ.) on Sep 3, 2021
+
+* directory of development
+heag05:/heag05/users/katagiri/fiber/21030201_camera1_offline/calib
+
+* original
+The original software was developed by Open-It.
+http://openit.kek.jp/project/MPPC-Readout-Module/public/
+Perhaps Nakamura-san of KEK now maintains it.
+Perhaps Kimijima-kun (Ibaraki, graduated in 2019) modified them slightly.
+
+* quick description of the fiber camera 1
+The fiber camera 1 is composed of 64 scintillation fibers, where 32 fibers are used for X direction, the other 32 fibers are for Y direction.
+The photons produced by the fibers are measured by a 64ch MPPC array.
+The electrical signals are fed into a EASIROC module, 
+which has 2 EASIROC chips.
+An EASIROC chip is an ASIC for MPPC, which has 32 channels.
+The electrical signals are charge-integrated, amplified and shaped in the ASIC.
+
+* sample data
+./test
+calibration data
+
+muon data
+
+"A sample of raw data of muon (no source) with 100000 events obtained by Harada on Sep 2021."
+
+* source file
+./src/calib.cc
+
+* compile
+make
+=> ./bin/calib
+recompile should be carried out by
+make clean
+make
+
+*** tutorial
+
+* pedestal
+
+
+
+
+
+
+
+
+
+
+
+
+
+*
+Read a raw data of EASIROC, calibrate them (pedestal subtraction and conversion from ADC to photoelectron), and create a ROOT file with a event tree and some quick-look histograms.
+- conversion
+[katagiri@heag05 calib]$ ./bin/calib ./test/20210901_cal.dat ./test/20210901_cal.root ./test/20210901.cal >& ./test/20210901_cal.log
+
+An example shell executing the above is calib.py .
+
+- check
+[katagiri@heag05 calib]$ cat test/20210901_cal.log 
+raw data filename: ./test/20210901_cal.dat
+output calibrated filename: ./test/20210901_cal.root
+pedestal table filename: ./test/20210901.cal
+Reading arguments is done. 
+There is not a calibration file ./test/20210901.cal
+The calibration constants, pedestal and gain, are defined as 0. and 1. 
+Start loop of event read and fill tree and histograms.
+End loop and write file.
+
+  root
+  root [1] TBrowser a;
+   select the obtained root file.
+   You can see the tree "tree" with pe (photoelectron) branch, 
+   histograms hpe_0, hpe_1,..., hpe_63 (p.e. spectrum for 64 channels of chip 1,2. 0-31 are chip 1, 32-63 are chip 2.), and hsumpe (64 channel sum).
+
+- plot
+A macro will be put on ./macro/.

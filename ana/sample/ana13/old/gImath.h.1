@@ -1,0 +1,58 @@
+/*************************************************************************
+Author: Hideaki Katagiri    06/04/2019 
+Modified 07/04/2019
+
+frequently used mathmatical functions, constants for Compton analysis.
+
+ *************************************************************************/
+ 
+#ifndef gI_Math_Included
+#define gI_Math_Included
+
+#include "TVector3.h"
+#include "Rtypes.h"
+
+/* technical information not for users
+   Unit of energy : MeV
+   Angle : degree for arguments 
+   Length : cm (not the same as Geant4 (mm))
+
+format see TMath in ROOT
+ constexpr is calculated when compiling => for speedup, but cannot use it by old C++
+
+If you define functions like constants for example, you have to add "inline". Otherwise, you will get a compile error like 
+   multiple definition of ...
+   collect2: ld returned 1 exit status
+
+*/
+
+namespace gImath {
+
+  ////// constant
+  inline const Double_t MeVTokeV() {
+    return 1.e+3; // MeV in Geant4
+  }
+
+  inline const Double_t Me()  {
+    // rest mass of electron
+    return 0.5109989461; // from Particle Data Group
+  } // MeV
+
+  inline const Double_t R0(){
+    // clasical electron radius
+    return 2.8179403227e-13 ; // from Particle Data Group
+  } // cm
+  
+  ////// 
+  //// Cross section
+  Double_t KleinNishina(Double_t theta, Double_t e);
+  Double_t KleinNishinaSolid(Double_t theta, Double_t e);
+
+  //// basic functions for reconstruction
+  Double_t E0(Double_t e1, Double_t e2, Double_t cos_theta1);
+  Double_t CosTheta0(Double_t e0, Double_t edep1);
+  Double_t CosTheta(TVector3 v1,TVector3 v2, TVector3 v3); 
+
+}
+
+#endif

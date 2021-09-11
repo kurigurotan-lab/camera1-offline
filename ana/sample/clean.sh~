@@ -1,0 +1,4 @@
+#!/bin/sh
+
+rm -f bat_gamma.sh.* *.pdf
+rm -f gen*.root

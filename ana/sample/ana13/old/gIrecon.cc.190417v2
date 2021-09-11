@@ -1,0 +1,236 @@
+/*
+Author: Hideaki Katagiri 17/04/2019
+
+gIrecon
+Encapsulate math routines.
+
+*/
+
+#include <vector>
+#include <algorithm>
+#include <numeric>
+
+#include "gIrecon.h"
+
+#include "TMath.h"
+#include "TF1.h"
+#include "TF3.h"
+#include "TVector3.h"
+#include "TLorentzVector.h"
+#include "TH1D.h"
+#include "TRandom3.h"
+#include "TString.h"
+#include "Rtypes.h"
+
+/* 
+   Unit of energy : MeV
+   Angle : degree for arguments
+   Length : mm, the same as Geant4
+*/
+
+const Bool_t _debug_in_girecon = true;
+static Bool_t _debug_in_girecon_draw = false;
+static Int_t _debug_in_girecon_draw_no = 0;
+static Int_t _debug_in_girecon_draw_no_max = 30;
+
+//// read in constructor  
+void gI::Recon::ReadMC(gI::MC &mc){
+  Clear();
+  fNint = mc.nCompton(); // not including photo absorption
+
+  for (Int_t i=0; i < fNint; i++) {  
+    TVector3 vint(mc.comptonScatPosX->at(i),mc.comptonScatPosY->at(i),mc.comptonScatPosZ->at(i));
+    fXint.push_back(vint);
+
+    TVector3 gp(mc.comptonScatPx->at(i),mc.comptonScatPy->at(i),mc.comptonScatPz->at(i));
+    TLorentzVector g4p;
+    g4p.SetVectM(gp,0.);// m=0 for gamma rays. It can work. 
+    fScatGam.push_back(g4p); 
+  }
+
+  if (fNint > 0 ) {
+    fEdep.push_back(fTruePrimaryGammaE-fScatGam[0].Energy());
+    if (_debug_in_girecon ) 
+      std::cout << "edep0 " << fTruePrimaryGammaE-fScatGam[0].Energy() << " " ;
+  }
+  for (Int_t i=1; i < fNint ; i++) {                                       
+    if (_debug_in_girecon ) {
+      std::cout << "E, px, py, pz " << fScatGam[i].Energy() << " "
+		<< mc.comptonScatPx->at(i) << " " 
+		<< mc.comptonScatPy->at(i) << " " 
+		<< mc.comptonScatPz->at(i)
+		<< std::endl;
+    }
+    fEdep.push_back(fScatGam[i-1].Energy()-fScatGam[i].Energy());
+  }        
+
+  fTotEdep = std::accumulate(fEdep.begin(), fEdep.end(), 0.);// sum
+
+}
+
+void gI::Recon::Clear(){
+  fNint = 0;
+  fXint.clear();
+  fEdep.clear();
+  fScatGam.clear();
+  fOrder.clear();
+}
+
+//// find orders of interaction 
+bool gI::Recon::FindOrder(TF1 *eres, TF3 *xres, Bool_t is_known_e){
+  fOrder.clear();
+  if (fNint <= 3 && !is_known_e) {
+    std::cout << "Warning in bool gI::Recon::FindOrder in gIrecon.cc : No. interactions is less than 4. At least 4 interaction positions must be known to estimate angle theta from geometry without known (assumed) primary energy. Private member fOrder is cleared and return false. " << std::endl;
+    return false;
+  }
+  if (fNint <= 2 && is_known_e) {
+    std::cout << "Warning in bool gI::Recon::FindOrder in gIrecon.cc : No. interactions is less than 3. At least 3 interaction positions must be known to estimate angle theta from geometry even with known (assumed) primary energy. Private member fOrder is cleared and return false. " << std::endl;
+    return false;
+  }
+  Double_t max_prob=0.;
+  std::vector<Int_t> order(fNint);
+  for (Int_t i=0;i<fNint;i++) order[i] = i;
+
+  Int_t iorder=0;
+  do {    
+    Double_t prob=GetOrderProb(order, eres, xres, is_known_e);
+    if ( max_prob < prob ) {
+      fOrder = order;
+      max_prob=prob;
+    }
+    if (_debug_in_girecon) { 
+      for (Int_t i=0;i<fNint;i++) std::cout << order.at(i) << " " ; 
+      std::cout << "(prob, max prob, ln prob)" << prob << " " 
+		<< max_prob << " " << TMath::Log(prob) << std::endl;
+    }
+    iorder ++;
+  } while (next_permutation(order.begin(),order.end()));// defined in STL <algorithm>
+  //  std::cout << "No. orders " << iorder << std::endl; // OK
+  return true;
+}
+
+Double_t gI::Recon::GetOrderProb(std::vector<Int_t> order, TF1 *eres, TF3 *xres, Bool_t is_known_e, Int_t ntimes, Int_t nbin){ 
+  //// obtain probability distribution functions  
+  std::vector<Double_t> prob_i(fNint-2); // probability for i-th interaction
+  TRandom *rndm = new TRandom3(); // used for randomizing energy and position
+  for (Int_t i=0;i<fNint-2;i++) {
+    // if the estimated E0 < total energy deposit, this order is not true.
+    Double_t cos_theta1_0=gI::Math::CosTheta(fXint[order[0]],fXint[order[1]],fXint[order[2]]);
+    Double_t e0_0;
+    if (is_known_e) e0_0 = fPrimaryEnergy;
+    else
+      e0_0=gI::Math::E0(fEdep[order[0]],fEdep[order[1]],cos_theta1_0);
+    if (e0_0 < TotalEdep()) {
+      prob_i[i]=0.;
+      if (!_debug_in_girecon_draw)
+	std::cout << "This order does not satisfy the energy conservation for the estimated E0 and the energy depositions." << std:: endl;
+      continue;
+    }
+    TH1D *hcostheta_geo = new TH1D("_gI_get_order_prob_pdf_geo","h",nbin,-1.,1.);
+    TH1D *hcostheta_kin = new TH1D("_gI_get_order_prob_pdf_kin","h",nbin,-1.,1.);
+    //TH1D *hcostheta_geo = new TH1D("_gI_get_order_prob_pdf_geo","h",nbin,- TMath::Pi(),TMath::Pi());
+    //TH1D *hcostheta_kin = new TH1D("_gI_get_order_prob_pdf_kin","h",nbin,- TMath::Pi(),TMath::Pi());
+    // main loop
+    for (Int_t j=0;j<ntimes;j++) {
+      // ordering and bluring energy and position of 
+      // interaction with resolutions
+      // randomize position
+      TVector3 xint[fNint]; // positions of interactions  
+      for (Int_t k=0;k<fNint;k++) {
+	Double_t dxint[3];
+	xres->GetRandom3(dxint[0],dxint[1],dxint[2]);
+	TVector3 dxint3(dxint);
+	xint[k] = fXint[order[k]]+dxint3;
+      }
+      // randomize energy
+      std::vector<Double_t> edep(fNint); // energy deposition
+      for (Int_t k=0;k<fNint-1;k++) {
+	Double_t edep_org=fEdep[order[k]];
+	edep[k] = TMath::Max(rndm->Gaus(edep_org,eres->Eval(edep_org)),0.);
+      }
+      ////// get cos(theta) in two ways
+      //// thetai from geometry
+      hcostheta_geo->Fill(gI::Math::CosTheta(xint[i],xint[i+1],xint[i+2]));
+      //hcostheta_geo->Fill(TMath::ACos(gI::Math::CosTheta(xint[i],xint[i+1],xint[i+2])));
+      //// thetai from kinematics
+      // get E0
+      Double_t cos_theta1=gI::Math::CosTheta(xint[0],xint[1],xint[2]);
+      Double_t e0=gI::Math::E0(edep[0],edep[1],cos_theta1);
+      // get ei
+      Double_t ei=e0;
+      for (Int_t k=0;k<i+1;k++) ei -= edep[k];
+      if (!_debug_in_girecon_draw) {
+	/*
+	std::cout << "costheta_geo" 
+		  << gI::Math::CosTheta(xint[i],xint[i+1],xint[i+2])
+		  << " ";
+	std::cout << "e0, ei, edep[i+1], costheta_kin "  << e0 << " " 
+		  << ei << " " << edep[i+1] << " " 
+		  << gI::Math::CosTheta0(ei,edep[i+1]);
+	if (TMath::Abs(gI::Math::CosTheta0(ei,edep[i+1])) > 1.) 
+	  std::cout << "Unexpected value for CosTheta0 (|CosTheta0|>1). This can cause when edep[i+1] is larger than Compton edge for ei. This can be over/underflow. So we should consider these for comparison of the histograms." << std::endl;
+	*/
+      }
+      hcostheta_kin->Fill(gI::Math::CosTheta0(ei,edep[i+1]));
+      //hcostheta_kin->Fill(TMath::ACos(gI::Math::CosTheta0(ei,edep[i+1])));
+    } // if j
+    // scale in order to make them to PDFs for i-th interaction
+    if (_debug_in_girecon) {
+      if (!_debug_in_girecon_draw) {
+	if (_debug_in_girecon_draw_no < _debug_in_girecon_draw_no_max) {
+	  hcostheta_geo->Write();
+	  hcostheta_kin->Write();
+	  _debug_in_girecon_draw_no++;
+	} else
+	  _debug_in_girecon_draw=true;
+      }
+    }
+    //// get final probability by multiplying PDFs for i-th interaction
+    //prob_i[i]= hcostheta_geo->Chi2Test(hcostheta_kin,"UU,OF,UF"); // return p-value
+    //    prob_i[i]= hcostheta_geo->KolmogorovTest(hcostheta_kin,"UO"); // Return probability. "UO" makes it include under/overflows.
+    //
+    /*
+    hcostheta_geo->Scale(1./hcostheta_geo->GetSumOfWeights());
+    hcostheta_kin->Scale(1./hcostheta_kin->GetSumOfWeights());
+    //// get final probability by multiplying PDFs for i-th interaction
+    hcostheta_geo->Multiply(hcostheta_kin);
+    prob_i[i]= hcostheta_geo->GetSumOfWeights(); /// Return the sum of weights excluding under/overflows.
+    */
+    Double_t sigma_geo=hcostheta_geo->GetRMS();
+    Double_t sigma_kin=hcostheta_kin->GetRMS();
+    Double_t mean_geo=hcostheta_geo->GetMean();
+    Double_t mean_kin=hcostheta_kin->GetMean();
+    prob_i[i]=TMath::Gaus(mean_geo-mean_kin, 0.,
+			  TMath::Sqrt(sigma_geo*sigma_geo+sigma_kin*sigma_kin)
+			  ,kFALSE);// if mean=1, p=1
+    if (_debug_in_girecon) {
+      std::cout << "Probability of " << i << "-th interaction is " 
+		<< prob_i[i] << std::endl;
+    } 
+    delete hcostheta_geo;
+    delete hcostheta_kin;
+  } // if i
+  delete rndm;
+  Double_t prob_tot=1.;
+  for (Int_t i=0;i<fNint-2;i++) prob_tot *= prob_i[i];
+  return prob_tot;
+  //return accumulate(prob_i.begin(), prob_i.end(), 1, std::multiplies<Double_t>()); // multiply all components, defined in numeric => does not work for friction
+}
+
+Bool_t gI::Recon::IsCorrectOrder(){
+  if (fOrder.size() == 0) {
+    std::cout << "Unexpected error in Bool_t gI::Recon::IsCorrectOrder(). Perhaps order is not updated in  Double_t gI::Recon::GetOrderProb()." << std::endl;
+    return false;
+  }
+  // true order from MC 
+  std::vector<Int_t> order(fNint);
+  for (Int_t i=0;i<fNint;i++) order[i] = i;
+  if (_debug_in_girecon) {
+    for (Int_t i=0;i<fNint;i++) std::cout << order[i];
+    std::cout << std::endl;
+    for (Int_t i=0;i<fNint;i++) std::cout << fOrder[i];
+    std::cout << std::endl;
+  }
+  //
+  return (fOrder == order) ;
+}

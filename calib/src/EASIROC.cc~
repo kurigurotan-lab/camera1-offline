@@ -1,0 +1,39 @@
+#ifndef gI_EASIROC_Included
+#define gI_EASIROC_Included
+
+//// constants and functions to manipulate low level data from EASIROC
+//// data is assumed to contain expected information when using functions to get information. data is obtained word by word by getOneWord function. So you have to know the data structure which is described in EASIROC users manual, for example.
+
+#include<iostream>
+#include<fstream>
+#include<cstdlib>
+
+const Int_t MaxChannelPerChip=32;
+const Int_t MaxChip=2;
+const Int_t MaxChannel=MaxChannelPerChip*MaxChip;
+
+void getOneWord(std::ifstream &ifs, int &data){
+  ifs.read((char*)&data, sizeof(int));
+}
+
+Int_t channel(int &data, int chip) {
+  return ((data >> 16) & 0xff) + chip * MaxChannelPerChip; // () is needed                                               
+}
+
+Int_t ADC(int &data){
+  return data & 0xfff;
+}
+
+Int_t chipID(int &data){
+  int chip_id = (data >> 24) & 0xff; // identification of chip and ADC/TDC                                               
+  if(0x81 == chip_id) return 0;
+  else if(0x60 == chip_id) return 1;
+  else if(0xcc == chip_id) // Mar 18, 2021, there is no 0xcc data                                                        
+    std::cout << "Unxepected error. This event includes TDC data?" << std::endl;
+  else
+    std::cout <<"Unexpected error. Identification of chip fails." << std::endl;
+
+  exit(EXIT_FAILURE);
+}
+
+#endif
