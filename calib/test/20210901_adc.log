@@ -1,10 +1,74 @@
 raw data filename: ../test/20210901_cal.dat
 output root filename for histograms: ../test/20210901_adc.root
 output plot filename: ../test/20210901_adc.pdf
-input pedestal filename: ./test/20210901.ped
+input pedestal filename: ../test/20210901.ped
 Reading arguments is done. 
-There is not a pedestal file ./test/20210901.ped
-The pedestal  are defined as 0.
+Read pedestal data (channel) (pedestal) ...
+0 800.514
+1 800.312
+2 803.391
+3 792.009
+4 802.186
+5 798.891
+6 802.072
+7 798.665
+8 799.868
+9 793.205
+10 799.326
+11 804.834
+12 797.607
+13 805.212
+14 800.322
+15 800.865
+16 801.204
+17 797.659
+18 798.112
+19 800.007
+20 798.627
+21 804.676
+22 798.614
+23 802.207
+24 802.532
+25 793.93
+26 800.902
+27 800.68
+28 798.562
+29 799.65
+30 796.559
+31 802.802
+32 794.255
+33 796.271
+34 785.296
+35 797.575
+36 791.055
+37 795.932
+38 792.994
+39 798.852
+40 799.405
+41 793.434
+42 798.8
+43 796.253
+44 796.45
+45 795.36
+46 796.98
+47 796.94
+48 792.357
+49 798.985
+50 796.109
+51 789.54
+52 785.689
+53 794.667
+54 797.156
+55 798.954
+56 794.431
+57 796.019
+58 793.63
+59 800.199
+60 800.399
+61 797.883
+62 794.636
+63 802.15
+64 channel pedestal data were read.
 Start loop of event read.
 End loop.
 Info in <TCanvas::Print>: pdf file ../test/20210901_adc.pdf has been created

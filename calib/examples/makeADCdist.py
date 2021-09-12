@@ -37,7 +37,7 @@ ana_shell="../bin/makeADCdist"
 rawdata="../test/20210901_cal.dat"
 outroot="../test/20210901_adc.root"
 plot="../test/20210901_adc.pdf"
-pedestal_table="./test/20210901.ped"
+pedestal_table="../test/20210901.ped"
 logfile="../test/20210901_adc.log"
 
 execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile)
