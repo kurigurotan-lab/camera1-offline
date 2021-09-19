@@ -1,5 +1,5 @@
 # camera1 offline
-Offline analysis programs for the fiber camera 1 reated by H. Katagiri on Sep 12, 2021.
+Offline analysis programs for the fiber camera 1 created by H. Katagiri on Sep 19, 2021.
 The analysis includes the calibrations.
 
 # how to clone
@@ -15,3 +15,10 @@ Resolving deltas: 100% (30/30), done.
 Before doing this, you need to put your SSH public key at the gitlab size on your account. To do that, see the followings:
 https://docs.gitlab.com/ee/gitlab-basics/create-your-ssh-keys.html
 Copy and paste ~/.ssh/id_rsa.pub on SSH Keys of User Settings at gitlab.
+
+# directory structure
+[katagiri@heag05 camera1-offline]$ ls -1
+ana/    <- offline analysis after calibration
+calib/    <- calibration programs
+doc/     <- various documents
+README.md    <- this file
