@@ -1,0 +1,13 @@
+raw data filename: ../test/20210915_absorber_ped.dat
+output pedestal filename: ../test/20210915_absorber.ped
+output root filename for pedestal histograms: ../test/20210915_absorber_ped.root
+output plot filename: ../test/20210915_absorber_ped.pdf
+Reading arguments is done. 
+Start loop of event read.
+End loop.
+Info in <TCanvas::Print>: pdf file ../test/20210915_absorber_ped.pdf has been created
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/20210915_absorber_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/20210915_absorber_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/20210915_absorber_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/20210915_absorber_ped.pdf
+Write files are done.

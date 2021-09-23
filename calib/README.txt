@@ -29,6 +29,9 @@ This ROOT macro obtains gain curves for each channel by fitting gain-HV dependen
 nels. You can get the final HV configuration as a text file, copy and paste them on the HV setting files of EASIROC (Input8bitDAC1.txt, Input8bitDAC2.txt), and do the cali\
 bration again to obtain the final calibration file.     
 
+* macro/fitADCabsorber137Cs662keVonly.C
+This ROOT macro fits ADC distributions of scintillators, obtains conversion factors (keV/ch) and energy resolutions (keV;sigma) for peak energy, plots the results in the PDF file, and writes them to the file of the calibration table.
+
 *** directory structure
 README.txt
  This file.

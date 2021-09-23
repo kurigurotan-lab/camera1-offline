@@ -2,6 +2,9 @@ raw data filename: ../test/20210901_cal.dat
 output root filename for histograms: ../test/20210901_adc.root
 output plot filename: ../test/20210901_adc.pdf
 input pedestal filename: ../test/20210901.ped
+Number of bins of ADC histograms: 1000
+Minimum ADC of ADC histograms: -100
+Maximum ADC of ADC histograms: 900
 Reading arguments is done. 
 Read pedestal data (channel) (pedestal) ...
 0 800.514

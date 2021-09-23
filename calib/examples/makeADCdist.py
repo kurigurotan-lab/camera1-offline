@@ -11,10 +11,11 @@ You can copy this file to your own directory and edit it freely.
 """
 import os
 
-def execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile):
+def execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile, nbin=1000, minadc=-100,maxadc=900):
     cmd=ana_shell  \
         + " " + rawdata + " " + outroot \
-        + " " + plot + " " + pedestal_table
+        + " " + plot + " " + pedestal_table \
+        + " " + str(nbin) + " " + str(minadc) + " " + str(maxadc)
     if not logfile == False:
         cmd = cmd + " >& "+logfile
     print "executed command is ",cmd
@@ -40,4 +41,11 @@ plot="../test/20210901_adc.pdf"
 pedestal_table="../test/20210901.ped"
 logfile="../test/20210901_adc.log"
 
+
 execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile)
+
+# for absorber
+#nbin=1000
+#minadc=-100
+#maxadc=1900
+#execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile, nbin,minadc,maxadc)

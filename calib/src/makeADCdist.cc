@@ -1,7 +1,7 @@
 /*
   makeADCdist.cc
   author: H. Katagiri (Ibaraki Univ.)
-  Ver.: 1.0 (Sep 4, 2021)
+  Ver.: 1.0 (Sep 21, 2021)
 
   Read a raw data (calibration data) of EASIROC, obtain ADC histograms, and create a ROOT file with quick-look histograms.
 
@@ -45,9 +45,6 @@ using namespace std;
 using namespace gI::EASIROC;
 
 // for p.e. histrogram. If there is not a calibration file, these parameters may be changed.
-Double_t MaxADC=1700.;
-Double_t MinADC=700.;
-Int_t ADCBin=1000; // Since the ADC in EASIROC is 12 bits, 1ch/bin is the minimum size.
 
 //// main
 int main(int argc, char* argv[]) {
@@ -55,7 +52,15 @@ int main(int argc, char* argv[]) {
   /////// arguments
   if (app.Argc() < 1) {
     cout << "In makeADCdist.cc at least one argument is needed." << endl;
-    cout << "How to use: makeADCdist (raw data filename like 20210901.dat) (output root filename for histograms like 20210901_adc.root) (output plot filename like 20210901_adc.pdf) (input pedestal filename like 20210901.ped)" << endl;
+    cout << "How to use: makeADCdist (raw data filename like 20210901.dat) (output root filename for histograms like 20210901_adc.root) (output plot filename like 20210901_adc.pdf) (input pedestal filename like 20210901.ped)
+
+
+
+
+
+
+
+" << endl;
     cout << "If a pedestal file exists, ADC values are subtracted by pedestal values." << endl;
     exit(EXIT_FAILURE);
   }
@@ -77,6 +82,22 @@ int main(int argc, char* argv[]) {
   if (app.Argc() >= 4) sped=app.Argv()[4];
   cout << "input pedestal filename: " << sped << endl;
 
+  // $5 histogram parameters, No. bins
+  TString sadcnbin="1000";
+  if (app.Argc() >= 5) sadcnbin=app.Argv()[5];
+  Int_t ADCBin=sadcnbin.Atof(); // Since the ADC in EASIROC is 12 bits, 1ch/bin is the minimum size.
+ cout << "Number of bins of ADC histograms: " << sadcnbin << endl;
+  // $6 histogram parameters, Minimum of ADC bin
+  TString sminadc="-100";
+  if (app.Argc() >= 6) sminadc=app.Argv()[6];
+  Double_t MinADC=sminadc.Atof(); 
+  cout << "Minimum ADC of ADC histograms: " << sminadc << endl;
+  // $7 histogram parameters, Maximum of ADC bin
+  TString smaxadc="900";
+  if (app.Argc() >= 7) smaxadc=app.Argv()[7];
+  Double_t MaxADC=smaxadc.Atof(); 
+  cout << "Maximum ADC of ADC histograms: " << smaxadc << endl;
+
   cout<<"Reading arguments is done. " << endl;
 
   // open raw data
@@ -94,8 +115,6 @@ int main(int argc, char* argv[]) {
     std::cout << "There is not a pedestal file " << sped << std::endl;
     std::cout << "The pedestal  are defined as 0."  << std::endl;
   } else {
-    MaxADC -= (MinADC+100.);
-    MinADC = -100.;
     Int_t nped=0;
     Int_t tmp_ch;
     Double_t tmp_ped, tmp_sigma; 
