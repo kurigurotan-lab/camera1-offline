@@ -1,0 +1,31 @@
+  *******************************************
+  *                                         *
+  *        W E L C O M E  to  R O O T       *
+  *                                         *
+  *   Version   5.34/34    2 October 2015   *
+  *                                         *
+  *  You are welcome to visit our Web site  *
+  *          http://root.cern.ch            *
+  *                                         *
+  *******************************************
+
+ROOT 5.34/34 (v5-34-34@v5-34-34, Oct 02 2015, 16:30:37 on linuxx8664gcc)
+
+CINT/ROOT C/C++ Interpreter version 5.18.00, July 2, 2010
+Type ? for help. Commands must be C++ statements.
+Enclose multiple statements between { }.
+
+Processing gainCurveMPPCabsorber.C...
+Check the number of pixels in ./20210914_absorber.cal ...
+Channel 17 is found.
+The number of pixels found in the calibration file is 1
+Start channel 0 fit...
+ FCN=1.34332e-12 FROM MIGRAD    STATUS=CONVERGED      76 CALLS          77 TOTAL
+                     EDM=2.69239e-12    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           1.44811e+00   5.15641e-03   7.12714e-07  -3.56314e-02
+   2  p1           4.73800e+01   1.21624e-02   3.78630e-07   2.75211e-03
+Info in <TCanvas::Print>: pdf file ./gain_curve_absorber.pdf has been created
+hv configrations with the conversion factor of around 1.5 is being written in ./calibrated_hvconfig_absorber.txt
+You can copy and paste the calibrated DAC data from 1.5 to Input8bitDACx.txt (EASIROC configuration file).
