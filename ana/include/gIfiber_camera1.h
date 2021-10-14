@@ -1,8 +1,7 @@
 /*************************************************************************
-Author: Hideaki Katagiri    23/03/2021
-
-handling fiber camera 1 data. 
-
+Author: Hideaki Katagiri    
+Last Update: 13/10/2021
+handling fiber camera 1 data after calibration. 
 
  *************************************************************************/
  
@@ -13,8 +12,8 @@ handling fiber camera 1 data.
 #include "TTree.h"
 #include "Rtypes.h"
 
-/* technical information not for users
-   Unit of energy : MeV
+/*  technical information not for users
+   Unit of energy : keV
    Angle : degree for arguments 
    Length : mm, the same as Geant4 => cm in ROOT, we use cm.
 
@@ -32,7 +31,8 @@ namespace gI {
   class FiberCamera1 {
   public:
     // constructor
-    FiberCamera1(TTree *tree){
+  FiberCamera1(TTree *tree):fNChannel(64),fIsMakeHitChannel(kFALSE){
+      // initialization orders should be the same order as the definition, otherwise, a warning such as "when initialized here [-Wreorder]" is invoked.
       SetBranch(tree);
     };
     // destructor
@@ -44,24 +44,44 @@ namespace gI {
     void GetEntry(Int_t ievent){ fTree->GetEntry(ievent);}
 
     // accessories
-    Bool_t IsX(Int_t ch) { return ch >= 0 && ch < 31 ;} // if flat cable from the is correctly connected to EASIROC. channel is EASIROC channel 
+    Int_t NChannel(){ return fNChannel;}
+    Bool_t IsX(Int_t ch) { return ch >= 0 && ch < 32 ;} // if flat cable from the is correctly connected to EASIROC. channel is EASIROC channel 
     Bool_t IsY(Int_t ch) { return ch >= 32 && ch < 64 ;}
-    void ChannelToIxIy(Int_t ch, Int_t &ix, Int_t &iy);
-
-
-    //
-    void CreateRawImage(TH2D *himage_x,TH2D *himage_y,TString name_prefix);
+    void ChannelToIxIz(Int_t ch, Int_t &ix, Int_t &iz);
+    Bool_t IsCorrectChannelID(Int_t ch) { return ch >=0 && ch <= NChannel();}
+    Double_t Pe(Int_t ch){ 
+      if (IsCorrectChannelID(ch)) return fPe->at(ch);
+      else return 0.;
+    }
+    Bool_t IsHitChannel(Int_t ch){
+      if (IsMakeHitChannel()) return fHitChannel.at(ch);
+      else return kFALSE;
+    };
+    Int_t NHitChannel(TString opt_xy="");
+    // opt_xy: "", X, Y
+    Double_t SumPe(TString opt="NoCut",TString opt_xy="");
+    // opt: NoCut, HitOnly
+    // opt_xy: "", X, Y
+    void CreateRawImage(TH2D *himage_x,TH2D *himage_y,TString name_prefix, TString opt="NoCut");
+    // opt: NoCut, HitOnly
+    void MakeHitChannel(Double_t threshold);
 
 
     // Static Public Member Functions, they can be called without instance.
     //    static Bool_t IsMCdata (TTree *tree);
 
   protected:
+    Bool_t IsMakeHitChannel(){return fIsMakeHitChannel;};
 
   private:
 
     TTree *fTree;
-    std::vector<Double_t> *fPe;// photoelectron=charge of each channel
+    std::vector<Double_t> *fPe;// photoelectron=charge of each channel of scatterer
+    std::vector<Bool_t> fHitChannel;
+
+    const Int_t fNChannel;
+    Bool_t fIsMakeHitChannel; // judge if MakeHitChannel has been called
+
 
   };
 

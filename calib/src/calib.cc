@@ -2,7 +2,7 @@
   calib.cc
   author: H. Katagiri (Ibaraki Univ.)
       originally provided by Open-It
-  Ver.: 1.0 (Sep 10, 2021)
+  Ver.: 1.0 (Oct 4, 2021)
 
   Read a raw data of EASIROC, calibrate them (pedestal subtraction and conversion from ADC to photoelectron), and create a ROOT file with a event tree and some quick-look histograms.
 
@@ -70,19 +70,19 @@ int main(int argc, char* argv[]) {
   }
   // $1 raw data filename like 20210901_cal.dat
   TString sin="./cal.dat";
-  if (app.Argc() >= 1) sin=app.Argv()[1];
+  if (app.Argc() > 1) sin=app.Argv()[1];
   cout << "raw data filename: " << sin << endl;
   // $2 output filename of calibrated data like 20210901_cal.root
   TString sout="./cal.root";
-  if (app.Argc() >= 2) sout=app.Argv()[2];
+  if (app.Argc() > 2) sout=app.Argv()[2];
   cout << "output calibrated filename: " << sout << endl;
   // $3 input filename of pedestal table like 20210901.ped
   TString sped="./ped.ped";
-  if (app.Argc() >= 3) sped=app.Argv()[3];
+  if (app.Argc() > 3) sped=app.Argv()[3];
   cout<<"pedestal table filename: " << sped << endl;
   // $4 input filename of calibration table like 20210901.cal
   TString scal="./cal.cal";
-  if (app.Argc() >= 4) scal=app.Argv()[4];
+  if (app.Argc() > 4) scal=app.Argv()[4];
   cout<<"calibration table filename: " << scal << endl;
 
   cout<<"Reading arguments is done. " << endl;

@@ -1,17 +1,21 @@
 #!/bin/sh
 
+
+RECOMPILE="true" # if "true", this executes recompile before analysis. 
+
 echo "Start ana.sh..."
 date
 
-input_data=../calib/2021030201_muon.root
+if $RECOMPILE = "true" ; then
+make clean
+make
+fi
+
+input_data=../calib/test/2021030201_muon.root
 output_root=./ana.root
 
-./ana<<EOF
-${input_data}
-${output_root}
-EOF
+./ana ${input_data} ${output_root}
 
-#done
 
 echo "End ana.sh."
 date

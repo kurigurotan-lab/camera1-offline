@@ -1,5 +1,5 @@
-raw data filename: ../test/20210901_cal.dat
-output calibrated filename: ../test/20210901_cal.root
+raw data filename: ../test/2021030201_muon.dat
+output calibrated filename: ../test/2021030201_muon.root
 pedestal table filename: ../test/20210901.ped
 calibration table filename: ../test/20210901.cal
 Reading arguments is done. 
@@ -71,7 +71,7 @@ Read pedestal data (channel) (pedestal) ...
 64 channel pedestal data were read.
 Read calibration data (channel) (gain=ADC/p.e.) ...
 0 28
-1 27.5
+1 28
 2 28
 3 29
 4 29
@@ -80,60 +80,60 @@ Read calibration data (channel) (gain=ADC/p.e.) ...
 7 27.5
 8 29
 9 30
-10 28.5
+10 29
 11 28.5
-12 29.5
-13 30
-14 29.5
+12 29
+13 29.5
+14 30
 15 28
 16 30
 17 29
-18 30
+18 29.6667
 19 28.6667
-20 30
-21 29.5
+20 29.6667
+21 29.3333
 22 29
-23 30
-24 15
-25 16.4444
-26 20.2857
-27 21.75
-28 29.5
+23 29.6667
+24 29.8
+25 29.8
+26 28.6
+27 29
+28 29.6667
 29 29.6667
 30 29
-31 31
+31 30.6667
 32 29.5
 33 28.5
 34 28.5
 35 29
 36 29
-37 30
+37 29.6667
 38 29
-39 28.5
+39 28.6667
 40 29
 41 30
-42 29
+42 29.5
 43 29
 44 29.5
 45 29.5
-46 29
-47 29
-48 29.5
-49 28.5
-50 19.6667
+46 28.6667
+47 29.3333
+48 29.3333
+49 29
+50 29.25
 51 29.3333
-52 14.5
-53 18.25
-54 12.5
-55 17.6
+52 29
+53 29.2
+54 20.2
+55 29.2
 56 28.5
 57 29
-58 29
-59 28.5
+58 29.5
+59 28.6667
 60 29
-61 29.5
-62 28.5
-63 20.3333
+61 29.6667
+62 28.6667
+63 30.75
 64 channel calibration data were read.
 Start loop of event read and fill tree and histograms.
 End loop and write file.

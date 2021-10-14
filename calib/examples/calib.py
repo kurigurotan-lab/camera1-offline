@@ -2,7 +2,7 @@
 
 """
 calib.py
-Generated in Sep 10, 2021
+Generated in Oct 4, 2021
 Author: H. Katagiri
 
 An example shell to use calib command, generating calibrated root file using a calibration table.
@@ -34,8 +34,8 @@ def checkDir(result_dir):
 #### main
 # this example assumes that you are in ./pedestal/ directory.
 ana_shell="../bin/calib"
-rawdata="../test/20210901_cal.dat"
-outroot="../test/20210901_cal.root"
+rawdata="../test/2021030201_muon.dat"
+outroot="../test/2021030201_muon.root"
 pedtable="../test/20210901.ped"
 caltable="../test/20210901.cal"
 logfile="../test/20210901_cal.log"

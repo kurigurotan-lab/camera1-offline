@@ -1,7 +1,7 @@
 /*
   pedestal.cc
   author: H. Katagiri (Ibaraki Univ.)
-  Ver.: 1.0 (Sep 5, 2021)
+  Ver.: 1.0 (Oct 4, 2021)
 
   Read a raw data (pedestal data) of EASIROC, obtain pedesltals (mean values and standard deviations), and create a ROOT file with quick-look histograms.
 
@@ -68,15 +68,15 @@ int main(int argc, char* argv[]) {
 
   // $1 raw data filename like 20210901_ped.dat
   TString sin="./ped.dat";
-  if (app.Argc() >= 1) sin=app.Argv()[1];
+  if (app.Argc() > 1) sin=app.Argv()[1];
   cout << "raw data filename: " << sin << endl;
   // $2 output pedestal filename like 20210901.ped
   TString sped="./ped.ped";
-  if (app.Argc() >= 2) sped=app.Argv()[2];
+  if (app.Argc() > 2) sped=app.Argv()[2];
   cout << "output pedestal filename: " << sped << endl;
   // $3 output root filename for pedestal histograms like 20210901_ped.root
   TString sout="./ped.root";
-  if (app.Argc() >= 3) sout=app.Argv()[3];
+  if (app.Argc() > 3) sout=app.Argv()[3];
   cout<<"output root filename for pedestal histograms: " << sout << endl;
   // $4 output plot filename like 20210901_ped.pdf
   TString splot="./ped.pdf";
