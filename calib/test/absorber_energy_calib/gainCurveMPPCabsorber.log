@@ -1,0 +1,69 @@
+  *******************************************
+  *                                         *
+  *        W E L C O M E  to  R O O T       *
+  *                                         *
+  *   Version   5.34/34    2 October 2015   *
+  *                                         *
+  *  You are welcome to visit our Web site  *
+  *          http://root.cern.ch            *
+  *                                         *
+  *******************************************
+
+ROOT 5.34/34 (v5-34-34@v5-34-34, Oct 02 2015, 16:30:37 on linuxx8664gcc)
+
+CINT/ROOT C/C++ Interpreter version 5.18.00, July 2, 2010
+Type ? for help. Commands must be C++ statements.
+Enclose multiple statements between { }.
+
+Processing gainCurveMPPCabsorber.C...
+Check the number of pixels in ./20211025_absorber_hv51.cal ...
+Channel 17 is found.
+Channel 24 is found.
+Channel 31 is found.
+The number of pixels found in the calibration file is 3
+Start channel 0 fit...
+ FCN=72.2806 FROM MIGRAD    STATUS=CONVERGED     212 CALLS         213 TOTAL
+                     EDM=5.04141e-09    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           2.32502e-01   1.98093e-03   7.34472e-07  -3.96804e-01
+   2  p1           4.02226e+01   9.56734e-02   2.11194e-05   2.87299e-03
+Start channel 1 fit...
+ FCN=2.90355e-05 FROM MIGRAD    STATUS=CONVERGED     181 CALLS         182 TOTAL
+                     EDM=1.13899e-08    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           2.44367e-01   3.03062e-03   7.34105e-07  -5.57930e+00
+   2  p1           4.08260e+01   1.36366e-01   1.44789e-06   2.38586e-02
+Start channel 2 fit...
+ FCN=167.786 FROM MIGRAD    STATUS=CONVERGED     307 CALLS         308 TOTAL
+                     EDM=1.46965e-08    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           2.42271e-01   1.90552e-04   7.34169e-07  -5.08340e+00
+   2  p1           4.00000e+01   2.07077e-02   4.70276e-04** at limit **
+Info in <TCanvas::Print>: pdf file ./gain_curve_absorber.pdf has been created
+Start channel 0 plot with actual HV value...
+ FCN=72.2806 FROM MIGRAD    STATUS=CONVERGED     120 CALLS         121 TOTAL
+                     EDM=2.94277e-11    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           2.32502e-01   1.97255e-03   7.34472e-07  -4.35687e-01
+   2  p1           4.67226e+01   9.53101e-02   5.13686e-06   3.96643e-03
+Start channel 1 plot with actual HV value...
+ FCN=2.90362e-05 FROM MIGRAD    STATUS=CONVERGED     108 CALLS         109 TOTAL
+                     EDM=1.20674e-08    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           2.44367e-01   3.02995e-03   7.34105e-07   7.97573e+00
+   2  p1           4.73260e+01   1.36364e-01   6.60828e-07  -7.90320e-02
+Start channel 2 plot with actual HV value...
+ FCN=160.504 FROM MIGRAD    STATUS=CONVERGED     130 CALLS         131 TOTAL
+                     EDM=1.78833e-08    STRATEGY= 1      ERROR MATRIX ACCURATE 
+  EXT PARAMETER                                   STEP         FIRST   
+  NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
+   1  p0           2.36042e-01   2.31118e-03   7.34362e-07  -9.70758e+00
+   2  p1           4.61923e+01   1.16851e-01   7.78308e-06   8.25603e-02
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve_absorber.pdf
+hv configrations with the conversion factor of around 3 is being written in ./calibrated_hvconfig_absorber.txt
+You can copy and paste the calibrated DAC data from 3 to Input8bitDACx.txt (EASIROC configuration file).

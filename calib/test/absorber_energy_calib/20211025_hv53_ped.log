@@ -1,0 +1,13 @@
+raw data filename: ../test/absorber_energy_calib/20211025_hv53_ped.dat
+output pedestal filename: ../test/absorber_energy_calib/20211025_hv53.ped
+output root filename for pedestal histograms: ../test/absorber_energy_calib/20211025_hv53_ped.root
+output plot filename: ../test/absorber_energy_calib/20211025_hv53_ped.pdf
+Reading arguments is done. 
+Start loop of event read.
+End loop.
+Info in <TCanvas::Print>: pdf file ../test/absorber_energy_calib/20211025_hv53_ped.pdf has been created
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/absorber_energy_calib/20211025_hv53_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/absorber_energy_calib/20211025_hv53_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/absorber_energy_calib/20211025_hv53_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/absorber_energy_calib/20211025_hv53_ped.pdf
+Write files are done.

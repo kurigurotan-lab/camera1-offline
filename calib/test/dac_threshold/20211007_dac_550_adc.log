@@ -1,0 +1,17 @@
+raw data filename: ../test/dac_threshold/20211007_dac_550.dat
+output root filename for histograms: ../test/dac_threshold/20211007_dac_550_adc.root
+output plot filename: ../test/dac_threshold/20211007_dac_550_adc.pdf
+input pedestal filename: ./NoPedestal.ped
+Number of bins of ADC histograms: 1000
+Minimum ADC of ADC histograms: -100
+Maximum ADC of ADC histograms: 2900
+Reading arguments is done. 
+There is not a pedestal file ./NoPedestal.ped
+The pedestal  are defined as 0.
+Start loop of event read.
+End loop.
+Info in <TCanvas::Print>: pdf file ../test/dac_threshold/20211007_dac_550_adc.pdf has been created
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/dac_threshold/20211007_dac_550_adc.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/dac_threshold/20211007_dac_550_adc.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/dac_threshold/20211007_dac_550_adc.pdf
+Write files are done.
