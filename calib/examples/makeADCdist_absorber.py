@@ -2,7 +2,8 @@
 
 """
 makeADCdist_absorber.py
-Generated in Sep 21, 2021
+Generated in Set 21, 2021
+Last update: Oct 25
 Author: H. Katagiri
 
 An example shell to use makeADCdist command, generating histograms of ADC distributions. This is almost the same as makeADCdist.py.
@@ -34,14 +35,30 @@ def checkDir(result_dir):
 
 #### main
 # this example assumes that you are in ./pedestal/ directory.
-ana_shell="../bin/makeADCdist"
-rawdata="../test/20210914_absorber_cal.dat"
-outroot="../test/20210914_absorber_adc.root"
-plot="../test/20210914_absorber_adc.pdf"
-pedestal_table="../test/20210915_absorber.ped"
-logfile="../test/20210914_absorber_adc.log"
+
 # for absorber
-nbin=1000
-minadc=-100
-maxadc=1900
-execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile, nbin,minadc,maxadc)
+ana_shell="../bin/makeADCdist"
+#nbin=1000
+#minadc=-100
+#maxadc=1900
+
+# any 1 trigger 
+# If there are multiple scintillators, each spectrum can have a large pedestal peak.
+# You can cut the pedestal peaks by changing minadc.
+nbin=500
+minadc=50
+maxadc=2550
+
+data_dir="../test/absorber_energy_calib/"
+data_prefix="20211025_"
+pedestal_table="../test/absorber_energy_calib/20211025_hv53.ped"
+
+datas=["hv51","hv53","hv54"]
+
+for data in datas:
+    rawdata=data_dir+data_prefix+str(data)+".dat"
+    outroot=data_dir+data_prefix+str(data)+"_adc.root"
+    plot=data_dir+data_prefix+str(data)+"_adc.pdf"
+    logfile=data_dir+data_prefix+str(data)+"_adc.log"
+
+    execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile, nbin,minadc,maxadc)

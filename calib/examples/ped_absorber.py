@@ -2,7 +2,7 @@
 
 """
 ped_absorber.py
-Generated in Sep 21, 2021
+Update date: Oct 25, 2021
 Author: H. Katagiri
 
 An example shell to use pedestal command. This is almost the same as ped.py.
@@ -34,10 +34,10 @@ def checkDir(result_dir):
 #### main
 # this example assumes that you are in ./pedestal/ directory.
 ana_shell="../bin/pedestal"
-rawdata="../test/20210915_absorber_ped.dat"
-pedestal_table="../test/20210915_absorber.ped"
-pedestal_root="../test/20210915_absorber_ped.root"
-plot="../test/20210915_absorber_ped.pdf"
-logfile="../test/20210915_absorber_ped.log"
+rawdata="../test/absorber_energy_calib/20211025_hv53_ped.dat"
+pedestal_table="../test/absorber_energy_calib/20211025_hv53.ped"
+pedestal_root="../test/absorber_energy_calib/20211025_hv53_ped.root"
+plot="../test/absorber_energy_calib/20211025_hv53_ped.pdf"
+logfile="../test/absorber_energy_calib/20211025_hv53_ped.log"
 
 execAna(ana_shell,rawdata,pedestal_table,pedestal_root, plot, logfile)

@@ -1,22 +1,37 @@
 /*
   gainCurveMPPCabsorber.C  (calib/macro/gainCurveMPPCabsorber.C)
   author: H. Katagiri (Ibaraki Univ.)
-  Ver.: 1.0 (Sep 24, 2021)
-  
+  Generated on Sep 24, 2021
+  Updated on Oct 31, 2021
+
   This ROOT macro obtains gain curves for each channel by fitting gain-HV dependences and the HV configurations where the gain (conversion factor) is the same for all channels. You can get the final HV configuration as a text file, copy and paste them on the HV setting files of EASIROC (Input8bitDAC1.txt, Input8bitDAC2.txt), and do the calibration again to obtain the final calibration file.
 
   This macro assumes ROOT ver.5. You can copy this macro to your analysis directory and edit it freely at your own risk. Enjoy!
 
   How to use:
 
+(1) Configuration
+You should edit the configuration at the beginning of void  gainCurveMPPCabsorber().
 
-[katagiri@heag05 test]$ root -q -b gainCurveMPPCabsorber.C >& gainCurveMPPCabsorber.log
+(2) execution
+[katagiri@heag05 absorber_energy_calib]$  root -q -b gainCurveMPPCabsorber.C >& gainCurveMPPCabsorber.log
 
   If you want see these messages, 
   you first use "script (log file)" command before invoking ROOT.
   After quiting ROOT, you enter "exit". You can obtain a log file.
 
-  check plots
+(3)  check results
+- log file
+[katagiri@heag05 absorber_energy_calib]$ less gainCurveMPPCabsorber.log 
+
+  If you see the warning message
+  "Warning in HVToDAC(). The DAC (except for 9bit, i.e., DAC=dac valu\
+e - 256) should be above 0. The value of hv_bias_final is too low?",
+the hv_bias value may be too low, which depends on conv_fac_calibrated, i.e., target gain. HV values for each pixel can be ajusted as HV = hv_bias_final - DAC adjustment within DAC adjustment < 4.5V. If they are out of range, we cannot set HV values of EASIROC.
+
+- calibration data
+[katagiri@heag05 absorber_energy_calib]$ less calibrated_hvconfig_absorber.txt
+- plot
   [katagiri@heag05 test]$ evince gain_curve_absorber.pdf &
 
 */
@@ -63,27 +78,36 @@ Int_t HVToDAC(Double_t hv, Double_t hv_bias=55., Int_t hvtype=1){
   // assuming HV is ON
   if (dac > max_dac) 
     cout << "Warning in HVToDAC(). The DAC (except for 9bit, i.e., DAC=dac value - 256) should be below " << max_dac << " according to the manual p.55." << endl;
+  if (dac < 0 )
+    cout << "Warning in HVToDAC(). The DAC (except for 9bit, i.e., DAC=dac value - 256) should be above 0. The value of hv_bias_final is too low?"  << endl;
+
   dac += 256;
   return dac;  // 9bit is 1 (ON)
 }
 
 void  gainCurveMPPCabsorber(){
+  //// configuration
   const Int_t ndata=3;
-  const TString caldata[ndata]={"./20210914_absorber.cal","./20210914_absorber.cal","./20210914_absorber.cal"};
-  const TString hvdata1[ndata]={"./easiroc_sample_setup/Input8bitDAC1.txt","./easiroc_sample_setup/Input8bitDAC1.txt","./easiroc_sample_setup/Input8bitDAC1.txt"}; // Input8bitDAC1.txt 0-31ch 
-  const TString hvdata2[ndata]={"./easiroc_sample_setup/Input8bitDAC2.txt","./easiroc_sample_setup/Input8bitDAC2.txt","./easiroc_sample_setup/Input8bitDAC2.txt"}; // Input8bitDAC2.txt 32-63ch
+  const TString caldata[ndata]={"./20211025_absorber_hv51.cal","./20211025_absorber_hv53.cal","./20211025_absorber_hv54.cal"};
+  const TString hvdata1[ndata]={"./Input8bitDAC1.txt","./Input8bitDAC1.txt","./Input8bitDAC1.txt"}; // Input8bitDAC1.txt 0-31ch. In this example, DAC1.txt is the same for all data.
+  const TString hvdata2[ndata]={"./Input8bitDAC2.txt","./Input8bitDAC2.txt","./Input8bitDAC2.txt"}; // Input8bitDAC2.txt 32-63ch. In this example, DAC1.txt is the same for all data.
   const TString hvdata_cal="./calibrated_hvconfig_absorber.txt"; // output hv configuration data
+  TString plot="./gain_curve_absorber.pdf";
 
-  const Double_t conv_fac_calibrated=1.5; // new hv configuration data are ajusted in order for the conversion factor to be conv_fac_calibrated. Conversion factors of absorbers are defined as ch/keV, which is different from those of scatterers. Here I set 1.5 as a default value (1000ch/662keV). This value largely affect the resolution and noise level. So you should determine this by checking the spectrums and pedestal tables. 
-  const Double_t hv_bias=50.;
+  const Double_t hv_bias[ndata]={51.,53.,54.};
+  const Double_t conv_fac_calibrated=3.0; // new hv configuration data are ajusted in order for the conversion factor to be conv_fac_calibrated. Conversion factors of absorbers are defined as ch/keV, which is different from those of scatterers. Here I set 3 as a default value (2000ch/662keV) to maximize the energy resolutions without saturation in the energies up to 662keV. This value largely affect the resolution, noise level and spectral shape. So you should determine this by checking the spectrums and pedestal tables. 
+  const Double_t hv_bias_final=55.; // This depends on conv_fac_calibrated, i.e., target gain. HV values for each pixel can be ajusted as HV = hv_bias_final - DAC adjustment within DAC adjustment < 4.5V. If they are out of range, we cannot set HV values of EASIROC.
   const Int_t hv_type=1; // used in DACToHV(). see manual p.52 internal: 0 (2.5V), external: 1 (4.5V) 
   const Double_t hv_error=0.01; // we do not know this value. But I set +-0.01V since the precision of DAC is 20mV.
-  TString plot="./gain_curve_absorber.pdf";
+
+  const Double_t hv_diff=6.5; // difference of HV values between EASIROC setup and real values
+
   const Double_t plot_xmin=40.; // also used in fitting
   const Double_t plot_xmax=55.; // also used in fitting
 
-  const Int_t max_channel=64;
+  //// end of configuration
 
+  const Int_t max_channel=64;
   Double_t tmp_npixel=0;
   // open first calibration data to check npixel
   cout << "Check the number of pixels in " << caldata[0].Data() << " ..." << endl;
@@ -175,7 +199,7 @@ void  gainCurveMPPCabsorber(){
 	      )) continue;
       else {
 	for (Int_t i=0;i<32;i++) {
-	  tmp_hv[i]=DACToHV(dac[i],hv_bias, hv_type);
+	  tmp_hv[i]=DACToHV(dac[i],hv_bias[idata], hv_type);
 	  if (idata == 0) {
 	    hv_cal[i]=tmp_hv[i];
 	    dac_cal[i]=dac[i];
@@ -203,7 +227,7 @@ void  gainCurveMPPCabsorber(){
       else {
 	for (Int_t i=0;i<32;i++) {
 	  Int_t ii=i+32;
-	  tmp_hv[ii]=DACToHV(dac[i],hv_bias, hv_type);
+	  tmp_hv[ii]=DACToHV(dac[i],hv_bias[idata], hv_type);
 	  if (idata == 0) {
 	    hv_cal[ii]=tmp_hv[ii];
 	    dac_cal[ii]=dac[i];
@@ -218,17 +242,6 @@ void  gainCurveMPPCabsorber(){
       hv[ipixel][idata] = tmp_hv[ch[ipixel][idata]];
     }
   }
-
-
-  // temporal, make pseudo data
-  for (Int_t idata=1;idata<ndata;idata++) {
-    for (Int_t ipixel=0;ipixel<npixel;ipixel++) {
-      hv[ipixel][idata] += (Double_t)idata * 2.;
-      conv_fac[ipixel][idata] *= (1.+(Double_t)idata * 2.);
-    }
-  }
-  //
-
 
   // fit, plot and obtain calibrated hv configurations
   // gROOT->SetBatch(kTRUE);
@@ -245,7 +258,7 @@ void  gainCurveMPPCabsorber(){
     TString gtitle="channel "; gtitle += ch[ipixel][0]; 
     g->SetTitle(gtitle);
     TAxis *ax=g->GetXaxis();
-    ax->SetTitle("HV (V)");
+    ax->SetTitle("EASIROC HV (V)");
     ax->SetTitleSize(0.06);
     ax->SetLabelSize(0.06);
     ax->SetRangeUser(plot_xmin,plot_xmax);
@@ -268,12 +281,50 @@ void  gainCurveMPPCabsorber(){
     g->Fit(func);
     // calibrated DAC and HV values
     Double_t tmp_x=func->GetX(conv_fac_calibrated);
-    dac_cal[ch[ipixel][0]]=HVToDAC(tmp_x,hv_bias,hv_type);
-    hv_cal[ch[ipixel][0]]=DACToHV(dac_cal[ch[ipixel][0]],hv_bias,hv_type);// this value is not the same as tmp_x because the precision of DAC is 20mV.
+    dac_cal[ch[ipixel][0]]=HVToDAC(tmp_x,hv_bias_final,hv_type);
+    hv_cal[ch[ipixel][0]]=DACToHV(dac_cal[ch[ipixel][0]],hv_bias_final,hv_type);// this value is not the same as tmp_x because the precision of DAC is 20mV.
   }
 
   c1.Update();
-  c1.Print(plot,"pdf");
+  c1.Print(plot+"(","pdf");
+  c1.Clear();
+  c1.Divide(2,2,0.01,0.01);
+  for (Int_t ipixel=0;ipixel<npixel;ipixel++) {
+    cout << "Start channel " << ipixel << " plot with actual HV value..." << endl;
+    Double_t tmp_xerror[ndata];
+    for (Int_t idata=0;idata<ndata;idata++) tmp_xerror[idata] = hv_error;
+    Double_t tmp_hv[ndata];
+    for (Int_t idata=0;idata<ndata;idata++) tmp_hv[idata] = hv[ipixel][idata]+hv_diff;
+    TGraphErrors *g=new TGraphErrors(ndata,tmp_hv, conv_fac[ipixel], tmp_xerror, conv_fac_err[ipixel]);
+    TString gtitle="channel "; gtitle += ch[ipixel][0]; 
+    g->SetTitle(gtitle);
+    TAxis *ax=g->GetXaxis();
+    ax->SetTitle("HV (V)");
+    ax->SetTitleSize(0.06);
+    ax->SetLabelSize(0.06);
+    ax->SetRangeUser(plot_xmin,plot_xmax);
+
+    TAxis *ay=g->GetYaxis();
+    ay->SetTitle("Conversion factor (ADC/keV)");
+    ay->SetTitleSize(0.06);
+    ay->SetLabelSize(0.06);
+    ay->SetTitleOffset(1.5);
+    g->SetMinimum(0.);
+
+    TF1 *func = new TF1("func","[0]*(x-[1])",plot_xmin+hv_diff,plot_xmax+hv_diff);
+    func->SetParameters(1. ,53.); // from MPPC manual, breakdown voltage=53V
+    func->SetParLimits(0,0.,1.e+3);
+    func->SetParLimits(1,plot_xmin,plot_xmax);
+    Int_t ipad=ipixel%4 +1;
+
+    c1.cd(ipad);
+    g->Draw("AP");
+    g->Fit(func);
+  }
+
+  c1.Update();
+  c1.Print(plot+")","pdf");
+
 
   // output hv configuration file
   cout << "hv configrations with the conversion factor of around " 
@@ -281,7 +332,7 @@ void  gainCurveMPPCabsorber(){
   std::ofstream ofcal(hvdata_cal.Data());
 
   ofcal << "# " << hvdata_cal.Data() << " this file is automatically generated by gainCurveMPPCabsorber() in gainCurveMPPCabsorber.C" <<endl;
-  ofcal << "# parameters (No. data, hv reference bias, hv type, the assumed conversion factor): " << ndata << " " << hv_bias << " " << hv_type << " " << conv_fac_calibrated << endl;
+  ofcal << "# parameters (No. data, hv reference bias of this calibration tabel, hv type, the assumed conversion factor): " << ndata << " " << hv_bias_final << " " << hv_type << " " << conv_fac_calibrated << endl;
   ofcal << "# calibration data are " ;
   for (Int_t idata=0;idata<ndata;idata++) ofcal << caldata[idata] << " ";
   ofcal << endl;

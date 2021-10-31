@@ -36,3 +36,9 @@ calib/    <- calibration programs
 doc/     <- various documents
 
 README.md    <- this file
+
+# latest pptx manual
+internally shared at
+https://ibarakiuniversity-my.sharepoint.com/:p:/r/personal/katagiri_vc_ibaraki_ac_jp/Documents/%E7%A0%94%E7%A9%B6%E5%AE%A4/%E7%A0%94%E7%A9%B6/%E3%82%AC%E3%83%B3%E3%83%9E%E3%82%A2%E3%82%A4/%E3%83%95%E3%82%A1%E3%82%A4%E3%83%90%E3%83%BC%E3%82%B3%E3%83%B3%E3%83%97%E3%83%88%E3%83%B3%E3%82%AB%E3%83%A1%E3%83%A9/%E3%83%97%E3%83%AD%E3%83%88%E3%82%BF%E3%82%A4%E3%83%97%E3%82%AB%E3%83%A1%E3%83%A9/1%E5%8F%B7%E6%A9%9F/%E3%82%AA%E3%83%95%E3%83%A9%E3%82%A4%E3%83%B3%E8%A7%A3%E6%9E%90/fiber_camera1_offline_manual.pptx?d=wc5f749e4725e4937aae1af1cfa21af92&csf=1&web=1&e=dA1xq4
+
+When the file is finalized, I will upload it to the gitlab.

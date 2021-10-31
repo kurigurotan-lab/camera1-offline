@@ -1,19 +1,26 @@
 /*
   makeADCdist.cc
   author: H. Katagiri (Ibaraki Univ.)
-  Ver.: 1.0 (Oct 4, 2021)
+  Update date: Oct 20, 2021
 
   Read a raw data (calibration data) of EASIROC, obtain ADC histograms, and create a ROOT file with quick-look histograms.
 
   How to use with ROOT 5
 
-[katagiri@heag05 calib]$ ./bin/makeADCdist ./test/20210901_cal.dat ./test/20210901_adc.root ./test/20210901_adc.pdf ./test/2021030201.ped >& ./test/20210901_adc.log
+[katagiri@heag05 examples]$ ../bin/makeADCdist
+../test/dac_threshold/20211007_dac_500.dat ../test/dac_threshold/20211007_dac_500_adc.root ../test/dac_threshold/20211007_dac_500_adc.pdf ./NoPedestal.ped 1000 -100 1900 >& ../test/dac_threshold/20211007_dac_500_adc.log
+
 
   // $1 raw data filename like 20210901_cal.dat
   // $2 output root filename for histograms like 20210901_adc.root
   // $3 output plot filename like 20210901_adc.pdf
   // $4 input pedestal filename like 20210901.ped
          if a pedestal file exists, ADC values are subtracted by pedestal values. 
+  // $5 histogram parameters, No. bins
+  Since the ADC in EASIROC is 12 bits, 1ch/bin is the minimum size.
+  // $6 histogram parameters, Minimum of ADC bin
+  // $7 histogram parameters, Maximum of ADC bin
+
   // >& xxx.log is a log file to check the execution.
 
   - check plot
@@ -41,6 +48,7 @@
 
 #include "EASIROC.h"
 
+
 using namespace std;
 using namespace gI::EASIROC;
 
@@ -50,7 +58,7 @@ using namespace gI::EASIROC;
 int main(int argc, char* argv[]) {
   TApplication app("app", &argc, argv);
   /////// arguments
-  if (app.Argc() < 1) {
+  if (app.Argc() < 2) {
     cout << "In makeADCdist.cc at least one argument is needed." << endl;
     cout << "How to use: makeADCdist (raw data filename like 20210901.dat) (output root filename for histograms like 20210901_adc.root) (output plot filename like 20210901_adc.pdf) (input pedestal filename like 20210901.ped)" << endl;
     cout << "If a pedestal file exists, ADC values are subtracted by pedestal values." << endl;
