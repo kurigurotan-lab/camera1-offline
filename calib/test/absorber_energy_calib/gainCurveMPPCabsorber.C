@@ -100,7 +100,7 @@ void  gainCurveMPPCabsorber(){
   const Int_t hv_type=1; // used in DACToHV(). see manual p.52 internal: 0 (2.5V), external: 1 (4.5V) 
   const Double_t hv_error=0.01; // we do not know this value. But I set +-0.01V since the precision of DAC is 20mV.
 
-  const Double_t hv_diff=9.; // difference of HV values between EASIROC setup and real values. http://golf.sci.ibaraki.ac.jp/pukiwiki/index.php?plugin=attach&refer=%C0%E7%C2%E6-%B0%F1%BE%EB%B2%F1%B5%C4%202019%C7%AF%C5%D9&openfile=20211105_harada_easiroc.pdf Input8bitDAC1 400, UDP =54V => real ~58V, => hv_diff = 9 (real 58.38V)
+  const Double_t hv_diff=6.; // difference of HV values between EASIROC setup and real values. http://golf.sci.ibaraki.ac.jp/pukiwiki/index.php?plugin=attach&refer=%C0%E7%C2%E6-%B0%F1%BE%EB%B2%F1%B5%C4%202019%C7%AF%C5%D9&openfile=20211105_harada_easiroc.pdf Input8bitDAC1 400, UDP =54V => real ~58V, => hv_diff = 6 (real 58.38V)
 
   const Double_t plot_xmin=40.; // also used in fitting
   const Double_t plot_xmax=55.; // also used in fitting

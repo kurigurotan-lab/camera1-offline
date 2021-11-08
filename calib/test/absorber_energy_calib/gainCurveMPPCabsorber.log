@@ -44,26 +44,26 @@ Start channel 2 fit...
    2  p1           4.00000e+01   2.07077e-02   4.70276e-04** at limit **
 Info in <TCanvas::Print>: pdf file ./gain_curve_absorber.pdf has been created
 Start channel 0 plot with actual HV value...
- FCN=72.2806 FROM MIGRAD    STATUS=CONVERGED      94 CALLS          95 TOTAL
-                     EDM=3.96906e-10    STRATEGY= 1      ERROR MATRIX ACCURATE 
+ FCN=72.2806 FROM MIGRAD    STATUS=CONVERGED     142 CALLS         143 TOTAL
+                     EDM=1.32748e-09    STRATEGY= 1      ERROR MATRIX ACCURATE 
   EXT PARAMETER                                   STEP         FIRST   
   NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
-   1  p0           2.32502e-01   1.96681e-03   7.34472e-07  -1.31717e-01
-   2  p1           4.92226e+01   9.50306e-02   5.24961e-06   3.45949e-03
+   1  p0           2.32502e-01   1.96692e-03   7.34472e-07  -3.74110e+00
+   2  p1           4.62226e+01   9.50361e-02   5.18492e-06   3.90733e-02
 Start channel 1 plot with actual HV value...
- FCN=2.90301e-05 FROM MIGRAD    STATUS=CONVERGED     101 CALLS         102 TOTAL
-                     EDM=1.09749e-10    STRATEGY= 1      ERROR MATRIX ACCURATE 
+ FCN=2.90325e-05 FROM MIGRAD    STATUS=CONVERGED     135 CALLS         136 TOTAL
+                     EDM=4.98786e-09    STRATEGY= 1      ERROR MATRIX ACCURATE 
   EXT PARAMETER                                   STEP         FIRST   
   NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
-   1  p0           2.44367e-01   3.02986e-03   7.34105e-07   1.98891e-02
-   2  p1           4.98260e+01   1.36359e-01   6.94940e-07   5.73476e-04
+   1  p0           2.44367e-01   3.02994e-03   7.34105e-07  -4.82568e-01
+   2  p1           4.68260e+01   1.36364e-01   6.63359e-07   1.05672e-02
 Start channel 2 plot with actual HV value...
- FCN=160.504 FROM MIGRAD    STATUS=CONVERGED      91 CALLS          92 TOTAL
-                     EDM=1.18267e-07    STRATEGY= 1      ERROR MATRIX ACCURATE 
+ FCN=160.504 FROM MIGRAD    STATUS=CONVERGED     115 CALLS         116 TOTAL
+                     EDM=1.74412e-07    STRATEGY= 1      ERROR MATRIX ACCURATE 
   EXT PARAMETER                                   STEP         FIRST   
   NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
-   1  p0           2.36042e-01   2.29659e-03   7.34362e-07  -3.87484e+01
-   2  p1           4.86923e+01   1.16107e-01   7.76242e-06   3.77910e-01
+   1  p0           2.36042e-01   2.29557e-03   7.34362e-07  -4.72017e+01
+   2  p1           4.56923e+01   1.16056e-01   7.89572e-06   4.29750e-01
 Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve_absorber.pdf
 hv configrations with the conversion factor of around 2.8 is being written in ./calibrated_hvconfig_absorber.txt
 You can copy and paste the calibrated DAC data from 2.8 to Input8bitDACx.txt (EASIROC configuration file).
