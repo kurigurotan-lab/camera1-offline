@@ -1,7 +1,8 @@
 /*
   gainCurveMPPC.C  (calib/macro/gainCurveMPPC.C)
   author: H. Katagiri (Ibaraki Univ.)
-  Ver.: 1.0 (Sep26, 2021)
+  Generated on Sep 26, 2021
+  Update date on Nov 8, 2021
   
   This ROOT macro obtains gain curves for each channel by fitting gain-HV dependences and the HV configurations where the gain (conversion factor) is the same for all channels. You can get the final HV configuration as a text file, copy and paste them on the HV setting files of EASIROC (Input8bitDAC1.txt, Input8bitDAC2.txt), and do the calibration again to obtain the final calibration file.
 
@@ -51,8 +52,8 @@ Int_t HVToDAC(Double_t hv, Double_t hv_bias=55., Int_t hvtype=1){
   const Int_t max_dac=240; // a dac value above this value should not be used according to the manual p.54
   Double_t dhv = hv - hv_bias;
   Int_t dac=0;
-  if (hvtype == 1) dac=(Int_t) (dhv+4.5)/0.02;
-  else if (hvtype == 0) dac=(Int_t) (dhv+2.5)/0.02;
+  if (hvtype == 1) dac=(Int_t) ((dhv+4.5)/0.02);
+  else if (hvtype == 0) dac=(Int_t) ((dhv+2.5)/0.02);
   else {
     cout << "Unexpected hvtype in HVToDAC(). hytype must be 0 or 1." << endl;
     return dac;
