@@ -16,55 +16,55 @@ Type ? for help. Commands must be C++ statements.
 Enclose multiple statements between { }.
 
 Processing gainCurveMPPCabsorber.C...
-Check the number of pixels in ./20211025_absorber_hv51.cal ...
-Channel 17 is found.
-Channel 24 is found.
-Channel 31 is found.
+Check the number of pixels in ./20211126_absorber_hv51v.cal ...
+Channel 49 is found.
+Channel 57 is found.
+Channel 63 is found.
 The number of pixels found in the calibration file is 3
 Start channel 0 fit...
- FCN=72.2806 FROM MIGRAD    STATUS=CONVERGED     212 CALLS         213 TOTAL
-                     EDM=5.04141e-09    STRATEGY= 1      ERROR MATRIX ACCURATE 
+ FCN=419.254 FROM MIGRAD    STATUS=CONVERGED     107 CALLS         108 TOTAL
+                     EDM=1.69304e-10    STRATEGY= 1  ERROR MATRIX UNCERTAINTY   1.8 per cent
   EXT PARAMETER                                   STEP         FIRST   
   NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
-   1  p0           2.32502e-01   1.98093e-03   7.34472e-07  -3.96804e-01
-   2  p1           4.02226e+01   9.56734e-02   2.11194e-05   2.87299e-03
+   1  p0           2.52297e-01   1.53047e-03  -1.05391e-07  -4.25552e-01
+   2  p1           4.13221e+01   5.87801e-02  -5.67271e-06   3.47845e-03
 Start channel 1 fit...
- FCN=2.90355e-05 FROM MIGRAD    STATUS=CONVERGED     181 CALLS         182 TOTAL
-                     EDM=1.13899e-08    STRATEGY= 1      ERROR MATRIX ACCURATE 
+ FCN=346.724 FROM MIGRAD    STATUS=CONVERGED     110 CALLS         111 TOTAL
+                     EDM=4.41018e-11    STRATEGY= 1  ERROR MATRIX UNCERTAINTY   2.2 per cent
   EXT PARAMETER                                   STEP         FIRST   
   NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
-   1  p0           2.44367e-01   3.03062e-03   7.34105e-07  -5.57930e+00
-   2  p1           4.08260e+01   1.36366e-01   1.44789e-06   2.38586e-02
+   1  p0           2.45811e-01   1.43292e-03  -7.92077e-08  -4.90342e-01
+   2  p1           4.14827e+01   5.48346e-02  -4.56560e-06   7.59563e-03
 Start channel 2 fit...
- FCN=167.786 FROM MIGRAD    STATUS=CONVERGED     307 CALLS         308 TOTAL
-                     EDM=1.46965e-08    STRATEGY= 1      ERROR MATRIX ACCURATE 
+ FCN=342.198 FROM MIGRAD    STATUS=CONVERGED     133 CALLS         134 TOTAL
+                     EDM=4.32471e-11    STRATEGY= 1  ERROR MATRIX UNCERTAINTY   2.1 per cent
   EXT PARAMETER                                   STEP         FIRST   
   NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
-   1  p0           2.42271e-01   1.90552e-04   7.34169e-07  -5.08340e+00
-   2  p1           4.00000e+01   2.07077e-02   4.70276e-04** at limit **
+   1  p0           2.30184e-01   1.38842e-03  -2.25092e-07   5.30527e-02
+   2  p1           3.98267e+01   6.66703e-02  -1.35541e-05   1.38834e-03
 Info in <TCanvas::Print>: pdf file ./gain_curve_absorber.pdf has been created
 Start channel 0 plot with actual HV value...
- FCN=72.2806 FROM MIGRAD    STATUS=CONVERGED     142 CALLS         143 TOTAL
-                     EDM=1.32748e-09    STRATEGY= 1      ERROR MATRIX ACCURATE 
+ FCN=419.254 FROM MIGRAD    STATUS=CONVERGED      98 CALLS          99 TOTAL
+                     EDM=6.25693e-10    STRATEGY= 1      ERROR MATRIX ACCURATE 
   EXT PARAMETER                                   STEP         FIRST   
   NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
-   1  p0           2.32502e-01   1.96692e-03   7.34472e-07  -3.74110e+00
-   2  p1           4.62226e+01   9.50361e-02   5.18492e-06   3.90733e-02
+   1  p0           2.52297e-01   1.52845e-03   7.33865e-07   2.54996e+00
+   2  p1           4.78221e+01   5.87254e-02   6.50484e-06  -5.02735e-02
 Start channel 1 plot with actual HV value...
- FCN=2.90325e-05 FROM MIGRAD    STATUS=CONVERGED     135 CALLS         136 TOTAL
-                     EDM=4.98786e-09    STRATEGY= 1      ERROR MATRIX ACCURATE 
+ FCN=346.724 FROM MIGRAD    STATUS=CONVERGED      99 CALLS         100 TOTAL
+                     EDM=5.42824e-10    STRATEGY= 1      ERROR MATRIX ACCURATE 
   EXT PARAMETER                                   STEP         FIRST   
   NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
-   1  p0           2.44367e-01   3.02994e-03   7.34105e-07  -4.82568e-01
-   2  p1           4.68260e+01   1.36364e-01   6.63359e-07   1.05672e-02
+   1  p0           2.45811e-01   1.42594e-03   7.34061e-07   6.62469e-02
+   2  p1           4.79827e+01   5.46124e-02   5.89395e-06   5.54698e-03
 Start channel 2 plot with actual HV value...
- FCN=160.504 FROM MIGRAD    STATUS=CONVERGED     115 CALLS         116 TOTAL
-                     EDM=1.74412e-07    STRATEGY= 1      ERROR MATRIX ACCURATE 
+ FCN=342.198 FROM MIGRAD    STATUS=CONVERGED     110 CALLS         111 TOTAL
+                     EDM=3.01507e-09    STRATEGY= 1      ERROR MATRIX ACCURATE 
   EXT PARAMETER                                   STEP         FIRST   
   NO.   NAME      VALUE            ERROR          SIZE      DERIVATIVE 
-   1  p0           2.36042e-01   2.29557e-03   7.34362e-07  -4.72017e+01
-   2  p1           4.56923e+01   1.16056e-01   7.89572e-06   4.29750e-01
+   1  p0           2.30184e-01   1.39522e-03   7.34545e-07  -2.79236e+00
+   2  p1           4.63267e+01   6.70022e-02   5.81017e-06   3.25419e-02
 Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve_absorber.pdf
-hv configrations with the conversion factor of around 2.8 is being written in ./calibrated_hvconfig_absorber.txt
-You can copy and paste the calibrated DAC data from 2.8 to Input8bitDACx.txt (EASIROC configuration file).
-At that time, you must use 54 V as a UDP HV value.
+hv configrations with the conversion factor of around 2.2 is being written in ./calibrated_hvconfig_absorber.txt
+You can copy and paste the calibrated DAC data from 2.2 to Input8bitDACx.txt (EASIROC configuration file).
+At that time, you must use 53 V as a UDP HV value.

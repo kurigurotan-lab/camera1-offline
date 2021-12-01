@@ -2,7 +2,7 @@
   gainCurveMPPCabsorber.C  (calib/macro/gainCurveMPPCabsorber.C)
   author: H. Katagiri (Ibaraki Univ.)
   Generated on Sep 24, 2021
-  Updated on Nov 8, 2021
+  Updated on Nov 30, 2021
 
   This ROOT macro obtains gain curves for each channel by fitting gain-HV dependences and the HV configurations where the gain (conversion factor) is the same for all channels. You can get the final HV configuration as a text file, copy and paste them on the HV setting files of EASIROC (Input8bitDAC1.txt, Input8bitDAC2.txt), and do the calibration again to obtain the final calibration file.
 
@@ -88,21 +88,21 @@ Int_t HVToDAC(Double_t hv, Double_t hv_bias=55., Int_t hvtype=1){
 void  gainCurveMPPCabsorber(){
   //// configuration
   const Int_t ndata=3;
-  const TString caldata[ndata]={"./20211025_absorber_hv51.cal","./20211025_absorber_hv53.cal","./20211025_absorber_hv54.cal"};
+  const TString caldata[ndata]={"./20211126_absorber_hv51v.cal","./20211126_absorber_hv52v.cal","./20211126_absorber_hv54v.cal"};
   const TString hvdata1[ndata]={"./Input8bitDAC1.txt","./Input8bitDAC1.txt","./Input8bitDAC1.txt"}; // Input8bitDAC1.txt 0-31ch. In this example, DAC1.txt is the same for all data.
   const TString hvdata2[ndata]={"./Input8bitDAC2.txt","./Input8bitDAC2.txt","./Input8bitDAC2.txt"}; // Input8bitDAC2.txt 32-63ch. In this example, DAC1.txt is the same for all data.
   const TString hvdata_cal="./calibrated_hvconfig_absorber.txt"; // output hv configuration data
   TString plot="./gain_curve_absorber.pdf";
 
-  const Double_t hv_bias[ndata]={51.,53.,54.};
-  const Double_t conv_fac_calibrated=2.8; // new hv configuration data are ajusted in order for the conversion factor to be conv_fac_calibrated. Conversion factors of absorbers are defined as ch/keV, which is different from those of scatterers. Here I set 2.8 as a default value (~1800ch/662keV) to maximize the energy resolutions without saturation in the energies up to 662keV. This value largely affect the resolution, noise level and spectral shape. So you should determine this by checking the spectrums and pedestal tables. 
-  const Double_t hv_bias_final=54.; // This depends on conv_fac_calibrated, i.e., target gain. HV values for each pixel can be ajusted as HV = hv_bias_final - DAC adjustment within DAC adjustment < 4.5V. If they are out of range, we cannot set HV values of EASIROC.
+  const Double_t hv_bias[ndata]={51.,52.,54.};
+  const Double_t conv_fac_calibrated=2.2; // new hv configuration data are ajusted in order for the conversion factor to be conv_fac_calibrated. Conversion factors of absorbers are defined as ch/keV, which is different from those of scatterers. Here I set 2.2. Higher voltage gives better energy resolutions at 662keV, but their spectral shapes seem to be distorted for some reason (saturation?). This value largely affect the resolution, noise level and spectral shape. So you should determine this by checking the spectrums and pedestal tables. 
+  const Double_t hv_bias_final=53.; // This depends on conv_fac_calibrated, i.e., target gain. HV values for each pixel can be ajusted as HV = hv_bias_final - DAC adjustment within DAC adjustment < 4.5V. If they are out of range, we cannot set HV values of EASIROC.
   const Int_t hv_type=1; // used in DACToHV(). see manual p.52 internal: 0 (2.5V), external: 1 (4.5V) 
   const Double_t hv_error=0.01; // we do not know this value. But I set +-0.01V since the precision of DAC is 20mV.
 
-  const Double_t hv_diff=6.; // difference of HV values between EASIROC setup and real values. http://golf.sci.ibaraki.ac.jp/pukiwiki/index.php?plugin=attach&refer=%C0%E7%C2%E6-%B0%F1%BE%EB%B2%F1%B5%C4%202019%C7%AF%C5%D9&openfile=20211105_harada_easiroc.pdf Input8bitDAC1 400, UDP =54V => real ~58V, => hv_diff = 6 (real 58.38V)
+  const Double_t hv_diff=6.5; // assumed difference of HV values between EASIROC setup and real values based on the measurement by Harada.
 
-  const Double_t plot_xmin=40.; // also used in fitting
+  const Double_t plot_xmin=30.; // also used in fitting
   const Double_t plot_xmax=55.; // also used in fitting
 
   //// end of configuration
@@ -274,7 +274,7 @@ void  gainCurveMPPCabsorber(){
     g->SetMinimum(0.);
 
     TF1 *func = new TF1("func","[0]*(x-[1])",plot_xmin,plot_xmax);
-    func->SetParameters(1. ,53.); // from MPPC manual, breakdown voltage=53V
+    func->SetParameters(1, 53.-hv_diff); // from MPPC manual, breakdown voltage=53V
     func->SetParLimits(0,0.,1.e+3);
     func->SetParLimits(1,plot_xmin,plot_xmax);
     Int_t ipad=ipixel%4 +1;
@@ -316,7 +316,7 @@ void  gainCurveMPPCabsorber(){
     g->SetMinimum(0.);
 
     TF1 *func = new TF1("func","[0]*(x-[1])",plot_xmin+hv_diff,plot_xmax+hv_diff);
-    func->SetParameters(1. ,53.); // from MPPC manual, breakdown voltage=53V
+    func->SetParameters(1 ,53.); // from MPPC manual, breakdown voltage=53V
     func->SetParLimits(0,0.,1.e+3);
     func->SetParLimits(1,plot_xmin,plot_xmax);
     Int_t ipad=ipixel%4 +1;
@@ -361,18 +361,17 @@ void  gainCurveMPPCabsorber(){
   ofcal << endl;
   ofcal << "# 32-63 channel hv DAC  with the conversion factor of around "
 	<< conv_fac_calibrated << endl;
-  for (Int_t ich=32;ich<63;ich++) ofcal << dac_cal[ich]  << " ";
+  for (Int_t ich=32;ich<64;ich++) ofcal << dac_cal[ich]  << " ";
   ofcal << endl;
   ofcal << "# 32-63 channel HV with the conversion factor of around "
 	<< conv_fac_calibrated << endl;
-  for (Int_t ich=32;ich<63;ich++) ofcal << hv_cal[ich]  << " ";
+  for (Int_t ich=32;ich<64;ich++) ofcal << hv_cal[ich]  << " ";
   ofcal << endl;
   ofcal << "# 32-63 channel real HV with the conversion factor of around "
 	<< conv_fac_calibrated << endl;
-  for (Int_t ich=32;ich<63;ich++) ofcal << hv_cal_real[ich]  << " ";
+  for (Int_t ich=32;ich<64;ich++) ofcal << hv_cal_real[ich]  << " ";
   ofcal << endl;
   cout << "You can copy and paste the calibrated DAC data from " << conv_fac_calibrated << " to Input8bitDACx.txt (EASIROC configuration file)." << endl;
   cout << "At that time, you must use " << hv_bias_final << " V as a UDP HV value." << endl;
   ofcal.close();
-
 }

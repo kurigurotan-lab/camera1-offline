@@ -1,0 +1,81 @@
+raw data filename: ../test/absorber_energy_calib/20211126_udp52v.dat
+output root filename for histograms: ../test/absorber_energy_calib/20211126_udp52v_adc.root
+output plot filename: ../test/absorber_energy_calib/20211126_udp52v_adc.pdf
+input pedestal filename: ../test/absorber_energy_calib/20211126.ped
+Number of bins of ADC histograms: 500
+Minimum ADC of ADC histograms: 50
+Maximum ADC of ADC histograms: 2550
+Reading arguments is done. 
+Read pedestal data (channel) (pedestal) ...
+0 784.5
+1 784.506
+2 787.872
+3 776.813
+4 787.328
+5 784.071
+6 787.396
+7 784.516
+8 785.601
+9 779.242
+10 785.318
+11 791.045
+12 784.178
+13 791.757
+14 787.14
+15 787.827
+16 787.986
+17 784.658
+18 784.933
+19 787.013
+20 785.67
+21 791.734
+22 785.615
+23 789.116
+24 789.265
+25 780.874
+26 787.619
+27 787.456
+28 785.222
+29 786.262
+30 782.887
+31 789.421
+32 791.4
+33 787.174
+34 775.829
+35 787.851
+36 781.136
+37 785.839
+38 783.076
+39 788.927
+40 789.769
+41 783.946
+42 789.339
+43 786.959
+44 787.574
+45 786.646
+46 788.432
+47 788.7
+48 788.905
+49 789.602
+50 788.252
+51 781.584
+52 777.41
+53 786.643
+54 788.551
+55 790.983
+56 786.247
+57 787.116
+58 785.495
+59 791.995
+60 792.459
+61 789.878
+62 786.762
+63 793.414
+64 channel pedestal data were read.
+Start loop of event read.
+End loop.
+Info in <TCanvas::Print>: pdf file ../test/absorber_energy_calib/20211126_udp52v_adc.pdf has been created
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/absorber_energy_calib/20211126_udp52v_adc.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/absorber_energy_calib/20211126_udp52v_adc.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/absorber_energy_calib/20211126_udp52v_adc.pdf
+Write files are done.

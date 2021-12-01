@@ -3,7 +3,7 @@
 """
 makeADCdist_absorber.py
 Generated in Set 21, 2021
-Last update: Oct 25
+Last update: Nov 29
 Author: H. Katagiri
 
 An example shell to use makeADCdist command, generating histograms of ADC distributions. This is almost the same as makeADCdist.py.
@@ -50,10 +50,10 @@ minadc=50
 maxadc=2550
 
 data_dir="../test/absorber_energy_calib/"
-data_prefix="20211025_"
-pedestal_table="../test/absorber_energy_calib/20211025_hv53.ped"
+data_prefix="20211126_"
+pedestal_table="../test/absorber_energy_calib/20211126.ped"
 
-datas=["hv51","hv53","hv54"]
+datas=["udp51v","udp52v","udp54v"]
 
 for data in datas:
     rawdata=data_dir+data_prefix+str(data)+".dat"
