@@ -159,6 +159,7 @@ int main(int argc, char* argv[]) {
   c1.cd(2);
   hadcsigma->Draw();
   c1.Update();
+  c1.Print(splot,"pdf");
   c1.Print(splot+"]","pdf");
 
   std::cout << "Write files are done." << std::endl;

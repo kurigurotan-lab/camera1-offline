@@ -1,7 +1,7 @@
 /*
   makeADCdist.cc
   author: H. Katagiri (Ibaraki Univ.)
-  Update date: Oct 20, 2021
+  Update on Jan 21, 2022
 
   Read a raw data (calibration data) of EASIROC, obtain ADC histograms, and create a ROOT file with quick-look histograms.
 
@@ -168,20 +168,15 @@ int main(int argc, char* argv[]) {
   gROOT->SetBatch(kTRUE);
   TCanvas c1("c1","pedestal histograms",700,500);
   c1.Divide(4,4,0.005,0.01);
-
+  c1.Print(splot+"[","pdf");
   for(int ch = 0; ch<MaxChannel; ++ch){
     Int_t ipad=ch%16 +1;
     c1.cd(ipad);
     hadc[ch]->Draw();
     c1.Update();
-    if (ch == 15)
-      c1.Print(splot+"(","pdf");
-    else if (ch == MaxChannel-1)
-      c1.Print(splot+")","pdf");
-    else if (ipad == 16 && ch != 15)
-      c1.Print(splot,"pdf");
-    
+    if (ipad == 16) c1.Print(splot,"pdf");
   }
+  c1.Print(splot+"]","pdf");
 
   std::cout << "Write files are done." << std::endl;
   fout->Write();
