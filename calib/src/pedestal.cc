@@ -2,6 +2,7 @@
   pedestal.cc
   author: H. Katagiri (Ibaraki Univ.)
   Ver.: 1.0 (Oct 4, 2021)
+  Updated on Jan 21, 2022
 
   Read a raw data (pedestal data) of EASIROC, obtain pedesltals (mean values and standard deviations), and create a ROOT file with quick-look histograms.
 
@@ -142,19 +143,14 @@ int main(int argc, char* argv[]) {
   // plot
   gROOT->SetBatch(kTRUE);
   TCanvas c1("c1","pedestal histograms",700,500);
+  c1.Print(splot+"[","pdf");
   c1.Divide(4,4,0.005,0.01);
   for(int ch = 0; ch<MaxChannel; ++ch){
     Int_t ipad=ch%16 +1;
     c1.cd(ipad);
     hadc[ch]->Draw();
     c1.Update();
-    if (ch == 15)
-      c1.Print(splot+"(","pdf");
-    else if (ch == MaxChannel-1)
-      //c1.Print(splot+")","pdf");
-      c1.Print(splot,"pdf");
-    else if (ipad == 16 && ch != 15)
-      c1.Print(splot,"pdf");
+    if (ipad == 16) c1.Print(splot,"pdf");
   }
   c1.Clear();
   c1.Divide(4,4);
@@ -163,7 +159,7 @@ int main(int argc, char* argv[]) {
   c1.cd(2);
   hadcsigma->Draw();
   c1.Update();
-  c1.Print(splot+")","pdf");
+  c1.Print(splot+"]","pdf");
 
   std::cout << "Write files are done." << std::endl;
   fout->Write();
