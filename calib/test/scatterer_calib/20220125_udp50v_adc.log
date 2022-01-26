@@ -1,0 +1,83 @@
+raw data filename: ../test/scatterer_calib/20220125_udp50v.dat
+output root filename for histograms: ../test/scatterer_calib/20220125_udp50v_adc.root
+output plot filename: ../test/scatterer_calib/20220125_udp50v_adc.pdf
+input pedestal filename: ../test/scatterer_calib/20220125.ped
+Number of bins of ADC histograms: 500
+Minimum ADC of ADC histograms: -100
+Maximum ADC of ADC histograms: 400
+Reading arguments is done. 
+Read pedestal data (channel) (pedestal) ...
+0 809.664
+1 810.097
+2 808.685
+3 805.922
+4 806.984
+5 807.364
+6 810.091
+7 812.862
+8 799.712
+9 807.968
+10 797.567
+11 804.441
+12 806.905
+13 799.205
+14 804.994
+15 812.614
+16 804.822
+17 805.119
+18 806.545
+19 804.526
+20 799.16
+21 808.738
+22 809.856
+23 802.729
+24 807.22
+25 801.029
+26 802.192
+27 802.022
+28 804.369
+29 806.039
+30 807.583
+31 808.764
+32 819.299
+33 811.707
+34 808.998
+35 809.855
+36 807.395
+37 810.166
+38 810.32
+39 809.267
+40 810.794
+41 801.609
+42 812.61
+43 813.896
+44 812.601
+45 808.18
+46 806.195
+47 807.411
+48 805.918
+49 814.055
+50 806.127
+51 815.881
+52 803.662
+53 814.24
+54 808.695
+55 811.019
+56 814.118
+57 814.229
+58 815.48
+59 813.571
+60 810.523
+61 810.013
+62 805.682
+63 813.225
+64 channel pedestal data were read.
+Start loop of event read.
+End loop.
+Info in <TCanvas::Print>: pdf file ../test/scatterer_calib/20220125_udp50v_adc.pdf has been created
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_udp50v_adc.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_udp50v_adc.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_udp50v_adc.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_udp50v_adc.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_udp50v_adc.pdf
+Write files are done.

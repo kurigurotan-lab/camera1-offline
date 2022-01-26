@@ -1,12 +1,15 @@
-
-Last update: Oct 31, 2021
-
+Last update: Jan 25, 2022
 
 * dac_threshold/
 DAC-ADC threshold calibration. 
 To find the threshold value of ADC of EASIROC for each DAC value. This also makes a calibration table (threshold ADC vs DAC of EASIROC). This must be obtained board by board (chip by chip).
 
+* scatterer_calib/
+To carry out field flattening of scatterers and obtain the final HV values.
+
 * absorber_energy_calib/
 To carry out field flattening of absorbers and obtain the final HV values.
+
+* muon/
 
 

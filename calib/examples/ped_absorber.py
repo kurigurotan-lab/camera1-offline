@@ -32,7 +32,7 @@ def checkDir(result_dir):
 
 
 #### main
-# this example assumes that you are in ./pedestal/ directory.
+# this example assumes that you are in example/ directory.
 ana_shell="../bin/pedestal"
 rawdata="../test/absorber_energy_calib/20211126_ped.dat"
 pedestal_table="../test/absorber_energy_calib/20211126.ped"

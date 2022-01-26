@@ -1,0 +1,15 @@
+raw data filename: ../test/scatterer_calib/20220125_ped.dat
+output pedestal filename: ../test/scatterer_calib/20220125.ped
+output root filename for pedestal histograms: ../test/scatterer_calib/20220125_ped.root
+output plot filename: ../test/scatterer_calib/20220125_ped.pdf
+Reading arguments is done. 
+Start loop of event read.
+End loop.
+Info in <TCanvas::Print>: pdf file ../test/scatterer_calib/20220125_ped.pdf has been created
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_ped.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ../test/scatterer_calib/20220125_ped.pdf
+Write files are done.

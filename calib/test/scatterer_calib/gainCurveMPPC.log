@@ -1,0 +1,1311 @@
+  *******************************************
+  *                                         *
+  *        W E L C O M E  to  R O O T       *
+  *                                         *
+  *   Version   5.34/34    2 October 2015   *
+  *                                         *
+  *  You are welcome to visit our Web site  *
+  *          http://root.cern.ch            *
+  *                                         *
+  *******************************************
+
+ROOT 5.34/34 (v5-34-34@v5-34-34, Oct 02 2015, 16:30:37 on linuxx8664gcc)
+
+CINT/ROOT C/C++ Interpreter version 5.18.00, July 2, 2010
+Type ? for help. Commands must be C++ statements.
+Enclose multiple statements between { }.
+
+Processing gainCurveMPPC.C...
+Info in <TCanvas::Print>: pdf file ./gain_curve.pdf has been created
+Start channel 0 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  5.65406e-07
+NCalls                    =          206
+p0                        =      5.49995   +/-   1.15715      	 (limited)
+p1                        =      41.5011   +/-   1.04033      	 (limited)
+Start channel 1 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =  6.75312e-10
+NCalls                    =           91
+p0                        =      5.24999   +/-   1.00986      	 (limited)
+p1                        =      41.5863   +/-   0.934946     	 (limited)
+Start channel 2 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  3.40969e-07
+NCalls                    =          138
+p0                        =      5.49988   +/-   1.4458       	 (limited)
+p1                        =      41.4405   +/-   1.31553      	 (limited)
+Start channel 3 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  5.65406e-07
+NCalls                    =          206
+p0                        =      5.49995   +/-   1.15715      	 (limited)
+p1                        =      41.5011   +/-   1.04033      	 (limited)
+Start channel 4 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  5.65406e-07
+NCalls                    =          206
+p0                        =      5.49995   +/-   1.15715      	 (limited)
+p1                        =      41.5011   +/-   1.04033      	 (limited)
+Start channel 5 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.59349e-08
+NCalls                    =          142
+p0                        =      5.49999   +/-   1.15392      	 (limited)
+p1                        =      41.5921   +/-   1.01861      	 (limited)
+Start channel 6 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =  4.46239e-09
+NCalls                    =          122
+p0                        =      5.74998   +/-   1.01171      	 (limited)
+p1                        =      41.5684   +/-   0.858388     	 (limited)
+Start channel 7 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =  1.15918e-07
+NCalls                    =          235
+p0                        =      4.74983   +/-   1.00676      	 (limited)
+p1                        =      41.0816   +/-   1.13554      	 (limited)
+Start channel 8 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =   1.4954e-08
+NCalls                    =          128
+p0                        =      5.49994   +/-   1.15656      	 (limited)
+p1                        =      41.4102   +/-   1.05861      	 (limited)
+Start channel 9 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  3.84365e-09
+NCalls                    =          136
+p0                        =      5.74998   +/-   1.30113      	 (limited)
+p1                        =      41.6843   +/-   1.07812      	 (limited)
+Start channel 10 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.31169e-06
+NCalls                    =          131
+p0                        =      5.24977   +/-   1.3009       	 (limited)
+p1                        =       41.237   +/-   1.28973      	 (limited)
+Start channel 11 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =   1.4954e-08
+NCalls                    =          128
+p0                        =      5.49994   +/-   1.15656      	 (limited)
+p1                        =      41.4102   +/-   1.05861      	 (limited)
+Start channel 12 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  5.08227e-10
+NCalls                    =          132
+p0                        =      5.49999   +/-   1.44105      	 (limited)
+p1                        =      41.6224   +/-   1.26425      	 (limited)
+Start channel 13 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =   1.4954e-08
+NCalls                    =          128
+p0                        =      5.49994   +/-   1.15656      	 (limited)
+p1                        =      41.4102   +/-   1.05861      	 (limited)
+Start channel 14 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.59349e-08
+NCalls                    =          142
+p0                        =      5.49999   +/-   1.15392      	 (limited)
+p1                        =      41.5921   +/-   1.01861      	 (limited)
+Start channel 15 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =  1.28997e-07
+NCalls                    =          203
+p0                        =      4.74984   +/-   1.0355       	 (limited)
+p1                        =      41.2921   +/-   1.12266      	 (limited)
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve.pdf
+Start channel 16 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.62968
+NDf                       =            1
+Edm                       =  1.13488e-08
+NCalls                    =          136
+p0                        =      5.33333   +/-   1.34974      	 (limited)
+p1                        =      41.4008   +/-   1.27635      	 (limited)
+Start channel 17 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.89363
+NDf                       =            1
+Edm                       =   1.5991e-07
+NCalls                    =          287
+p0                        =      5.24992   +/-   1.39823      	 (limited)
+p1                        =      41.4381   +/-   1.3334       	 (limited)
+Start channel 18 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =          1.5
+NDf                       =            1
+Edm                       =  3.19181e-07
+NCalls                    =          144
+p0                        =      5.49973   +/-   0.867163     	 (limited)
+p1                        =      41.7434   +/-   0.742039     	 (limited)
+Start channel 19 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.09683e-08
+NCalls                    =          126
+p0                        =      5.00005   +/-   1.15671      	 (limited)
+p1                        =      41.5134   +/-   1.141        	 (limited)
+Start channel 20 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.59349e-08
+NCalls                    =          142
+p0                        =      5.49999   +/-   1.15392      	 (limited)
+p1                        =      41.5921   +/-   1.01861      	 (limited)
+Start channel 21 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.71303e-07
+NCalls                    =          116
+p0                        =      5.75012   +/-   1.3009       	 (limited)
+p1                        =      41.7714   +/-   1.05851      	 (limited)
+Start channel 22 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =  1.45001e-11
+NCalls                    =          102
+p0                        =         5.25   +/-   1.0105       	 (limited)
+p1                        =      41.7768   +/-   0.899466     	 (limited)
+Start channel 23 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  9.88873e-09
+NCalls                    =          220
+p0                        =      5.24995   +/-   1.30186      	 (limited)
+p1                        =       41.618   +/-   1.19755      	 (limited)
+Start channel 24 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.62968
+NDf                       =            1
+Edm                       =  6.98642e-07
+NCalls                    =          215
+p0                        =      5.33293   +/-   1.34966      	 (limited)
+p1                        =       41.588   +/-   1.22971      	 (limited)
+Start channel 25 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.62968
+NDf                       =            1
+Edm                       =  2.02751e-08
+NCalls                    =          174
+p0                        =      5.66668   +/-   1.34924      	 (limited)
+p1                        =      41.8702   +/-   1.09088      	 (limited)
+Start channel 26 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66653
+NDf                       =            1
+Edm                       =  2.13426e-08
+NCalls                    =           87
+p0                        =      5.33333   +/-   1.15635      	 (limited)
+p1                        =        41.88   +/-   0.991221     	 (limited)
+Start channel 27 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12958
+NDf                       =            1
+Edm                       =  7.99545e-11
+NCalls                    =          121
+p0                        =      4.83335   +/-   1.25336      	 (limited)
+p1                        =      41.3915   +/-   1.31005      	 (limited)
+Start channel 28 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12973
+NDf                       =            1
+Edm                       =  2.14026e-07
+NCalls                    =          189
+p0                        =      5.49977   +/-   1.25114      	 (limited)
+p1                        =      41.8748   +/-   1.04122      	 (limited)
+Start channel 29 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12958
+NDf                       =            1
+Edm                       =  5.25766e-09
+NCalls                    =          160
+p0                        =      5.83334   +/-   1.25111      	 (limited)
+p1                        =      42.0752   +/-   0.93946      	 (limited)
+Start channel 30 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12973
+NDf                       =            1
+Edm                       =  2.14026e-07
+NCalls                    =          189
+p0                        =      5.49977   +/-   1.25114      	 (limited)
+p1                        =      41.8748   +/-   1.04122      	 (limited)
+Start channel 31 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      5.35191
+NDf                       =            1
+Edm                       =  3.21627e-11
+NCalls                    =          174
+p0                        =      5.83335   +/-   1.64066      	 (limited)
+p1                        =      41.7705   +/-   1.31619      	 (limited)
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve.pdf
+Start channel 32 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      5.04167
+NDf                       =            1
+Edm                       =  3.21565e-08
+NCalls                    =          169
+p0                        =      5.75001   +/-   1.59274      	 (limited)
+p1                        =      41.7134   +/-   1.31182      	 (limited)
+Start channel 33 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =   1.4954e-08
+NCalls                    =          128
+p0                        =      5.49994   +/-   1.15656      	 (limited)
+p1                        =      41.4102   +/-   1.05861      	 (limited)
+Start channel 34 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  6.97191e-09
+NCalls                    =          187
+p0                        =      5.74997   +/-   1.29749      	 (limited)
+p1                        =      41.8582   +/-   1.0365       	 (limited)
+Start channel 35 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.30651e-06
+NCalls                    =          207
+p0                        =      5.49947   +/-   1.15626      	 (limited)
+p1                        =      41.7735   +/-   0.98323      	 (limited)
+Start channel 36 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  8.62498e-08
+NCalls                    =          110
+p0                        =      5.24995   +/-   1.30248      	 (limited)
+p1                        =      41.4276   +/-   1.24466      	 (limited)
+Start channel 37 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.71303e-07
+NCalls                    =          116
+p0                        =      5.75012   +/-   1.3009       	 (limited)
+p1                        =      41.7714   +/-   1.05851      	 (limited)
+Start channel 38 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  3.79424e-07
+NCalls                    =          166
+p0                        =      5.50003   +/-   1.44562      	 (limited)
+p1                        =      41.7134   +/-   1.24471      	 (limited)
+Start channel 39 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  4.69605e-08
+NCalls                    =          258
+p0                        =      5.24993   +/-   1.2992       	 (limited)
+p1                        =      41.3323   +/-   1.26475      	 (limited)
+Start channel 40 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  4.93841e-07
+NCalls                    =          115
+p0                        =       5.7499   +/-   1.30084      	 (limited)
+p1                        =      41.5104   +/-   1.11663      	 (limited)
+Start channel 41 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  3.40969e-07
+NCalls                    =          138
+p0                        =      5.49988   +/-   1.4458       	 (limited)
+p1                        =      41.4405   +/-   1.31553      	 (limited)
+Start channel 42 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.59349e-08
+NCalls                    =          142
+p0                        =      5.49999   +/-   1.15392      	 (limited)
+p1                        =      41.5921   +/-   1.01861      	 (limited)
+Start channel 43 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      5.04167
+NDf                       =            1
+Edm                       =  3.21565e-08
+NCalls                    =          169
+p0                        =      5.75001   +/-   1.59274      	 (limited)
+p1                        =      41.7134   +/-   1.31182      	 (limited)
+Start channel 44 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  5.65406e-07
+NCalls                    =          206
+p0                        =      5.49995   +/-   1.15715      	 (limited)
+p1                        =      41.5011   +/-   1.04033      	 (limited)
+Start channel 45 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.30867e-07
+NCalls                    =           86
+p0                        =      5.50018   +/-   1.44603      	 (limited)
+p1                        =      41.5317   +/-   1.29206      	 (limited)
+Start channel 46 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =   1.1582e-10
+NCalls                    =          159
+p0                        =         5.25   +/-   1.30139      	 (limited)
+p1                        =      41.5229   +/-   1.22034      	 (limited)
+Start channel 47 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  2.73545e-09
+NCalls                    =          194
+p0                        =      4.99999   +/-   1.15685      	 (limited)
+p1                        =      41.2133   +/-   1.20956      	 (limited)
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve.pdf
+Start channel 48 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  4.60382e-09
+NCalls                    =          142
+p0                        =      5.99999   +/-   1.30098      	 (limited)
+p1                        =      41.8383   +/-   1.00026      	 (limited)
+Start channel 49 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.89356
+NDf                       =            1
+Edm                       =  5.61964e-09
+NCalls                    =          133
+p0                        =      5.83331   +/-   1.20458      	 (limited)
+p1                        =      41.7276   +/-   0.975078     	 (limited)
+Start channel 50 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.89343
+NDf                       =            1
+Edm                       =  1.37194e-09
+NCalls                    =          204
+p0                        =      5.74998   +/-   1.20634      	 (limited)
+p1                        =      41.8486   +/-   0.965675     	 (limited)
+Start channel 51 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12973
+NDf                       =            1
+Edm                       =  1.64056e-08
+NCalls                    =          190
+p0                        =      5.50001   +/-   1.25302      	 (limited)
+p1                        =      41.6931   +/-   1.08343      	 (limited)
+Start channel 52 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  3.79424e-07
+NCalls                    =          166
+p0                        =      5.50003   +/-   1.44562      	 (limited)
+p1                        =      41.7134   +/-   1.24471      	 (limited)
+Start channel 53 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.89343
+NDf                       =            1
+Edm                       =  1.37194e-09
+NCalls                    =          204
+p0                        =      5.74998   +/-   1.20634      	 (limited)
+p1                        =      41.8486   +/-   0.965675     	 (limited)
+Start channel 54 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      5.04167
+NDf                       =            1
+Edm                       =  1.47519e-08
+NCalls                    =          191
+p0                        =         5.75   +/-   1.591        	 (limited)
+p1                        =      41.8873   +/-   1.26307      	 (limited)
+Start channel 55 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  5.08227e-10
+NCalls                    =          132
+p0                        =      5.49999   +/-   1.44105      	 (limited)
+p1                        =      41.6224   +/-   1.26425      	 (limited)
+Start channel 56 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12973
+NDf                       =            1
+Edm                       =  1.64056e-08
+NCalls                    =          190
+p0                        =      5.50001   +/-   1.25302      	 (limited)
+p1                        =      41.6931   +/-   1.08343      	 (limited)
+Start channel 57 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  5.65406e-07
+NCalls                    =          206
+p0                        =      5.49995   +/-   1.15715      	 (limited)
+p1                        =      41.5011   +/-   1.04033      	 (limited)
+Start channel 58 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  6.97191e-09
+NCalls                    =          187
+p0                        =      5.74997   +/-   1.29749      	 (limited)
+p1                        =      41.8582   +/-   1.0365       	 (limited)
+Start channel 59 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.18843e-07
+NCalls                    =          177
+p0                        =      5.49983   +/-   1.44585      	 (limited)
+p1                        =       41.895   +/-   1.19802      	 (limited)
+Start channel 60 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  6.97191e-09
+NCalls                    =          187
+p0                        =      5.74997   +/-   1.29749      	 (limited)
+p1                        =      41.8582   +/-   1.0365       	 (limited)
+Start channel 61 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  2.50023e-10
+NCalls                    =          141
+p0                        =          5.5   +/-   1.44591      	 (limited)
+p1                        =      41.8042   +/-   1.22149      	 (limited)
+Start channel 62 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  9.88873e-09
+NCalls                    =          220
+p0                        =      5.24995   +/-   1.30186      	 (limited)
+p1                        =       41.618   +/-   1.19755      	 (limited)
+Start channel 63 fit...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =    4.024e-08
+NCalls                    =          170
+p0                        =      6.00001   +/-   1.15477      	 (limited)
+p1                        =      41.9911   +/-   0.858937     	 (limited)
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve.pdf
+Start channel 0 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  7.67849e-09
+NCalls                    =          111
+p0                        =      5.49996   +/-   1.15481      	 (limited)
+p1                        =      48.0012   +/-   1.0381       	 (limited)
+Start channel 1 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =  7.82076e-08
+NCalls                    =           96
+p0                        =      5.25011   +/-   1.01048      	 (limited)
+p1                        =      48.0864   +/-   0.935381     	 (limited)
+Start channel 2 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.20381e-07
+NCalls                    =          109
+p0                        =      5.49984   +/-   1.44358      	 (limited)
+p1                        =      47.9405   +/-   1.31341      	 (limited)
+Start channel 3 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  7.67849e-09
+NCalls                    =          111
+p0                        =      5.49996   +/-   1.15481      	 (limited)
+p1                        =      48.0012   +/-   1.0381       	 (limited)
+Start channel 4 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  7.67849e-09
+NCalls                    =          111
+p0                        =      5.49996   +/-   1.15481      	 (limited)
+p1                        =      48.0012   +/-   1.0381       	 (limited)
+Start channel 5 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.27884e-09
+NCalls                    =           97
+p0                        =      5.49998   +/-   1.15479      	 (limited)
+p1                        =      48.0921   +/-   1.01928      	 (limited)
+Start channel 6 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =   4.7946e-07
+NCalls                    =          111
+p0                        =       5.7501   +/-   1.01019      	 (limited)
+p1                        =      48.0685   +/-   0.856977     	 (limited)
+Start channel 7 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =  1.21062e-09
+NCalls                    =          103
+p0                        =      4.74998   +/-   1.01046      	 (limited)
+p1                        =      47.5817   +/-   1.13949      	 (limited)
+Start channel 8 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  3.76961e-09
+NCalls                    =          107
+p0                        =      5.49997   +/-   1.1548       	 (limited)
+p1                        =      47.9103   +/-   1.05689      	 (limited)
+Start channel 9 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.41017e-07
+NCalls                    =           99
+p0                        =         5.75   +/-   1.29929      	 (limited)
+p1                        =      48.1843   +/-   1.07649      	 (limited)
+Start channel 10 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  7.91744e-09
+NCalls                    =           98
+p0                        =      5.25004   +/-   1.29916      	 (limited)
+p1                        =      47.7372   +/-   1.28777      	 (limited)
+Start channel 11 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  3.76961e-09
+NCalls                    =          107
+p0                        =      5.49997   +/-   1.1548       	 (limited)
+p1                        =      47.9103   +/-   1.05689      	 (limited)
+Start channel 12 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.21365e-08
+NCalls                    =          115
+p0                        =      5.49995   +/-   1.44353      	 (limited)
+p1                        =      48.1224   +/-   1.26632      	 (limited)
+Start channel 13 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  3.76961e-09
+NCalls                    =          107
+p0                        =      5.49997   +/-   1.1548       	 (limited)
+p1                        =      47.9103   +/-   1.05689      	 (limited)
+Start channel 14 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.27884e-09
+NCalls                    =           97
+p0                        =      5.49998   +/-   1.15479      	 (limited)
+p1                        =      48.0921   +/-   1.01928      	 (limited)
+Start channel 15 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =   7.2693e-09
+NCalls                    =          102
+p0                        =      4.74996   +/-   1.01045      	 (limited)
+p1                        =      47.7922   +/-   1.09534      	 (limited)
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve.pdf
+Start channel 16 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.62968
+NDf                       =            1
+Edm                       =  5.09952e-07
+NCalls                    =          104
+p0                        =       5.3335   +/-   1.34695      	 (limited)
+p1                        =       47.901   +/-   1.27348      	 (limited)
+Start channel 17 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.89363
+NDf                       =            1
+Edm                       =  8.90604e-08
+NCalls                    =          106
+p0                        =      5.25009   +/-   1.39529      	 (limited)
+p1                        =      47.9383   +/-   1.33035      	 (limited)
+Start channel 18 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =          1.5
+NDf                       =            1
+Edm                       =  9.94439e-09
+NCalls                    =          125
+p0                        =      5.49995   +/-   0.866084     	 (limited)
+p1                        =      48.2436   +/-   0.740979     	 (limited)
+Start channel 19 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  6.33188e-07
+NCalls                    =          122
+p0                        =      4.99966   +/-   1.15464      	 (limited)
+p1                        =       48.013   +/-   1.13898      	 (limited)
+Start channel 20 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.27884e-09
+NCalls                    =           97
+p0                        =      5.49998   +/-   1.15479      	 (limited)
+p1                        =      48.0921   +/-   1.01928      	 (limited)
+Start channel 21 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.98869e-08
+NCalls                    =          113
+p0                        =      5.74998   +/-   1.29907      	 (limited)
+p1                        =      48.2713   +/-   1.05698      	 (limited)
+Start channel 22 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.04167
+NDf                       =            1
+Edm                       =  3.35043e-08
+NCalls                    =          104
+p0                        =      5.24993   +/-   1.01039      	 (limited)
+p1                        =      48.2768   +/-   0.899287     	 (limited)
+Start channel 23 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  3.20482e-07
+NCalls                    =          108
+p0                        =      5.24995   +/-   1.2994       	 (limited)
+p1                        =       48.118   +/-   1.19517      	 (limited)
+Start channel 24 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.62968
+NDf                       =            1
+Edm                       =   3.0061e-07
+NCalls                    =           91
+p0                        =      5.33316   +/-   1.34748      	 (limited)
+p1                        =      48.0881   +/-   1.2275       	 (limited)
+Start channel 25 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.62968
+NDf                       =            1
+Edm                       =  3.39057e-08
+NCalls                    =          107
+p0                        =      5.66666   +/-   1.34733      	 (limited)
+p1                        =      48.3702   +/-   1.08924      	 (limited)
+Start channel 26 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66653
+NDf                       =            1
+Edm                       =  1.89894e-07
+NCalls                    =          111
+p0                        =      5.33328   +/-   1.15491      	 (limited)
+p1                        =      48.3799   +/-   0.989907     	 (limited)
+Start channel 27 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12958
+NDf                       =            1
+Edm                       =  4.61424e-07
+NCalls                    =          102
+p0                        =      4.83337   +/-   1.25068      	 (limited)
+p1                        =      47.8916   +/-   1.30706      	 (limited)
+Start channel 28 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12973
+NDf                       =            1
+Edm                       =  6.92295e-10
+NCalls                    =          126
+p0                        =          5.5   +/-   1.25102      	 (limited)
+p1                        =       48.375   +/-   1.04093      	 (limited)
+Start channel 29 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12958
+NDf                       =            1
+Edm                       =  1.07778e-06
+NCalls                    =          135
+p0                        =      5.83291   +/-   1.25082      	 (limited)
+p1                        =       48.575   +/-   0.93928      	 (limited)
+Start channel 30 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12973
+NDf                       =            1
+Edm                       =  6.92295e-10
+NCalls                    =          126
+p0                        =          5.5   +/-   1.25102      	 (limited)
+p1                        =       48.375   +/-   1.04093      	 (limited)
+Start channel 31 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      5.35191
+NDf                       =            1
+Edm                       =  1.02193e-07
+NCalls                    =          106
+p0                        =      5.83348   +/-   1.63606      	 (limited)
+p1                        =      48.2706   +/-   1.31233      	 (limited)
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve.pdf
+Start channel 32 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      5.04167
+NDf                       =            1
+Edm                       =    3.409e-09
+NCalls                    =          109
+p0                        =      5.75003   +/-   1.58785      	 (limited)
+p1                        =      48.2134   +/-   1.30767      	 (limited)
+Start channel 33 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  3.76961e-09
+NCalls                    =          107
+p0                        =      5.49997   +/-   1.1548       	 (limited)
+p1                        =      47.9103   +/-   1.05689      	 (limited)
+Start channel 34 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.36167e-09
+NCalls                    =          113
+p0                        =      5.74998   +/-   1.29912      	 (limited)
+p1                        =      48.3582   +/-   1.0377       	 (limited)
+Start channel 35 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  8.61214e-09
+NCalls                    =          104
+p0                        =      5.50001   +/-   1.15474      	 (limited)
+p1                        =       48.274   +/-   0.981661     	 (limited)
+Start channel 36 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.34516e-09
+NCalls                    =          112
+p0                        =      5.24999   +/-   1.29914      	 (limited)
+p1                        =      47.9276   +/-   1.24132      	 (limited)
+Start channel 37 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.98869e-08
+NCalls                    =          113
+p0                        =      5.74998   +/-   1.29907      	 (limited)
+p1                        =      48.2713   +/-   1.05698      	 (limited)
+Start channel 38 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.75587e-08
+NCalls                    =          118
+p0                        =      5.49993   +/-   1.44349      	 (limited)
+p1                        =      48.2133   +/-   1.24281      	 (limited)
+Start channel 39 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  3.16655e-07
+NCalls                    =          103
+p0                        =      5.24994   +/-   1.29943      	 (limited)
+p1                        =      47.8323   +/-   1.26485      	 (limited)
+Start channel 40 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.28079e-06
+NCalls                    =          109
+p0                        =      5.74987   +/-   1.29962      	 (limited)
+p1                        =      48.0102   +/-   1.11553      	 (limited)
+Start channel 41 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.20381e-07
+NCalls                    =          109
+p0                        =      5.49984   +/-   1.44358      	 (limited)
+p1                        =      47.9405   +/-   1.31341      	 (limited)
+Start channel 42 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.27884e-09
+NCalls                    =           97
+p0                        =      5.49998   +/-   1.15479      	 (limited)
+p1                        =      48.0921   +/-   1.01928      	 (limited)
+Start channel 43 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      5.04167
+NDf                       =            1
+Edm                       =    3.409e-09
+NCalls                    =          109
+p0                        =      5.75003   +/-   1.58785      	 (limited)
+p1                        =      48.2134   +/-   1.30767      	 (limited)
+Start channel 44 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  7.67849e-09
+NCalls                    =          111
+p0                        =      5.49996   +/-   1.15481      	 (limited)
+p1                        =      48.0012   +/-   1.0381       	 (limited)
+Start channel 45 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.64957e-08
+NCalls                    =          109
+p0                        =      5.49997   +/-   1.44356      	 (limited)
+p1                        =      48.0315   +/-   1.28983      	 (limited)
+Start channel 46 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  7.70886e-09
+NCalls                    =          103
+p0                        =      5.24998   +/-   1.29919      	 (limited)
+p1                        =      48.0228   +/-   1.21815      	 (limited)
+Start channel 47 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  6.81786e-09
+NCalls                    =          103
+p0                        =      4.99998   +/-   1.15484      	 (limited)
+p1                        =      47.7133   +/-   1.20732      	 (limited)
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve.pdf
+Start channel 48 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  2.14071e-08
+NCalls                    =          105
+p0                        =      5.99993   +/-   1.29913      	 (limited)
+p1                        =      48.3383   +/-   0.99877      	 (limited)
+Start channel 49 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.89356
+NDf                       =            1
+Edm                       =  6.93345e-08
+NCalls                    =          111
+p0                        =      5.83328   +/-   1.20299      	 (limited)
+p1                        =      48.2276   +/-   0.973712     	 (limited)
+Start channel 50 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.89343
+NDf                       =            1
+Edm                       =  2.65551e-10
+NCalls                    =          112
+p0                        =         5.75   +/-   1.20288      	 (limited)
+p1                        =      48.3486   +/-   0.962809     	 (limited)
+Start channel 51 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12973
+NDf                       =            1
+Edm                       =  1.07543e-08
+NCalls                    =           94
+p0                        =      5.49998   +/-   1.251        	 (limited)
+p1                        =      48.1931   +/-   1.08158      	 (limited)
+Start channel 52 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.75587e-08
+NCalls                    =          118
+p0                        =      5.49993   +/-   1.44349      	 (limited)
+p1                        =      48.2133   +/-   1.24281      	 (limited)
+Start channel 53 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.89343
+NDf                       =            1
+Edm                       =  2.65551e-10
+NCalls                    =          112
+p0                        =         5.75   +/-   1.20288      	 (limited)
+p1                        =      48.3486   +/-   0.962809     	 (limited)
+Start channel 54 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      5.04167
+NDf                       =            1
+Edm                       =  2.64986e-09
+NCalls                    =          120
+p0                        =      5.74999   +/-   1.58787      	 (limited)
+p1                        =      48.3872   +/-   1.26048      	 (limited)
+Start channel 55 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.21365e-08
+NCalls                    =          115
+p0                        =      5.49995   +/-   1.44353      	 (limited)
+p1                        =      48.1224   +/-   1.26632      	 (limited)
+Start channel 56 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      3.12973
+NDf                       =            1
+Edm                       =  1.07543e-08
+NCalls                    =           94
+p0                        =      5.49998   +/-   1.251        	 (limited)
+p1                        =      48.1931   +/-   1.08158      	 (limited)
+Start channel 57 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  7.67849e-09
+NCalls                    =          111
+p0                        =      5.49996   +/-   1.15481      	 (limited)
+p1                        =      48.0012   +/-   1.0381       	 (limited)
+Start channel 58 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.36167e-09
+NCalls                    =          113
+p0                        =      5.74998   +/-   1.29912      	 (limited)
+p1                        =      48.3582   +/-   1.0377       	 (limited)
+Start channel 59 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.16441e-07
+NCalls                    =          129
+p0                        =      5.50016   +/-   1.44342      	 (limited)
+p1                        =      48.3953   +/-   1.19573      	 (limited)
+Start channel 60 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  1.36167e-09
+NCalls                    =          113
+p0                        =      5.74998   +/-   1.29912      	 (limited)
+p1                        =      48.3582   +/-   1.0377       	 (limited)
+Start channel 61 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      4.16667
+NDf                       =            1
+Edm                       =  1.47912e-08
+NCalls                    =           85
+p0                        =      5.49995   +/-   1.44353      	 (limited)
+p1                        =      48.3042   +/-   1.21937      	 (limited)
+Start channel 62 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =        3.375
+NDf                       =            1
+Edm                       =  3.20482e-07
+NCalls                    =          108
+p0                        =      5.24995   +/-   1.2994       	 (limited)
+p1                        =       48.118   +/-   1.19517      	 (limited)
+Start channel 63 plot with actual HV value...
+
+****************************************
+Minimizer is Minuit / Migrad
+Chi2                      =      2.66667
+NDf                       =            1
+Edm                       =  1.38431e-07
+NCalls                    =          118
+p0                        =      5.99995   +/-   1.15488      	 (limited)
+p1                        =       48.491   +/-   0.858974     	 (limited)
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve.pdf
+Info in <TCanvas::Print>: Current canvas added to pdf file ./gain_curve.pdf
+hv configrations with the conversion factor of around 30 is being written in ./calibrated_hvconfig.txt
+You can copy and paste the calibrated DAC data from 30 to Input8bitDACx.txt (EASIROC configuration file).
+At that time, you must use 50 V as a UDP HV value.

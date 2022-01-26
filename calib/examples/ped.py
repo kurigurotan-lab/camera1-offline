@@ -31,12 +31,12 @@ def checkDir(result_dir):
 
 
 #### main
-# this example assumes that you are in ./pedestal/ directory.
+# this example assumes that you are in example/ directory.
 ana_shell="../bin/pedestal"
-rawdata="../test/20210901_ped.dat"
-pedestal_table="../test/20210901.ped"
-pedestal_root="../test/20210901_ped.root"
-plot="../test/20210901_ped.pdf"
-logfile="../test/20210901_ped.log"
+rawdata="../test/scatterer_calib/20220125_ped.dat"
+pedestal_table="../test/scatterer_calib/20220125.ped"
+pedestal_root="../test/scatterer_calib/20220125_ped.root"
+plot="../test/scatterer_calib/20220125_ped.pdf"
+logfile="../test/scatterer_calib/20220125_ped.log"
 
 execAna(ana_shell,rawdata,pedestal_table,pedestal_root, plot, logfile)

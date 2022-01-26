@@ -4,6 +4,7 @@
 makeADCdist.py
 Generated in Sep 5, 2021
 Author: H. Katagiri
+Updated on Jan 25, 2022
 
 An example shell to use makeADCdist command, generating histograms of ADC distributions.
 You can copy this file to your own directory and edit it freely.
@@ -33,19 +34,22 @@ def checkDir(result_dir):
 
 
 #### main
-# this example assumes that you are in ./pedestal/ directory.
+# this example assumes that you are in example/ directory.
 ana_shell="../bin/makeADCdist"
-rawdata="../test/20210901_cal.dat"
-outroot="../test/20210901_adc.root"
-plot="../test/20210901_adc.pdf"
-pedestal_table="../test/20210901.ped"
-logfile="../test/20210901_adc.log"
 
+nbin=500
+minadc=-100
+maxadc=400
 
-execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile)
+data_dir="../test/scatterer_calib/"
+data_prefix="20220125_"
+pedestal_table="../test/scatterer_calib/20220125.ped"
+datas=["udp48v","udp49v","udp50v"]
 
-# for absorber
-#nbin=1000
-#minadc=-100
-#maxadc=1900
-#execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile, nbin,minadc,maxadc)
+for data in datas:
+    rawdata=data_dir+data_prefix+str(data)+".dat"
+    outroot=data_dir+data_prefix+str(data)+"_adc.root"
+    plot=data_dir+data_prefix+str(data)+"_adc.pdf"
+    logfile=data_dir+data_prefix+str(data)+"_adc.log"
+
+    execAna(ana_shell,rawdata,outroot, plot, pedestal_table, logfile, nbin,minadc,maxadc)

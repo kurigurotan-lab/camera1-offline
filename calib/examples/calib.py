@@ -34,10 +34,10 @@ def checkDir(result_dir):
 #### main
 # this example assumes that you are in ./pedestal/ directory.
 ana_shell="../bin/calib"
-rawdata="../test/2021030201_muon.dat"
-outroot="../test/2021030201_muon.root"
-pedtable="../test/20210901.ped"
-caltable="../test/20210901.cal"
-logfile="../test/20210901_cal.log"
+rawdata="../test/muon/20220126_muon.dat"
+outroot="../test/muon/20220126_muon.root"
+pedtable="../test/scatterer_calib/20220125.ped"
+caltable="../test/scatterer_calib/20220125_final.cal"
+logfile="../test/muon/20220126_muon_cal.log"
 
 execAna(ana_shell,rawdata,outroot, pedtable, caltable, logfile)

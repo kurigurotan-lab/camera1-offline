@@ -214,7 +214,7 @@ int main(int argc, char* argv[]) {
       hpe[ch]->Fill(cal_adc);
       dpe[ch] = cal_adc;
     }
-    Double_t sumpe=std::accumulate(adc.begin(), adc.end(), 0);
+    Double_t sumpe=std::accumulate(dpe.begin(), dpe.end(), 0);
     hsumpe->Fill(sumpe);
     tree->Fill(); 
   }
