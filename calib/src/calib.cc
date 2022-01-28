@@ -3,6 +3,7 @@
   author: H. Katagiri (Ibaraki Univ.)
       originally provided by Open-It
   Ver.: 1.0 (Oct 4, 2021)
+  Update on Jan 27, 2022
 
   Read a raw data of EASIROC, calibrate them (pedestal subtraction and conversion from ADC to photoelectron), and create a ROOT file with a event tree and some quick-look histograms.
 
@@ -214,7 +215,7 @@ int main(int argc, char* argv[]) {
       hpe[ch]->Fill(cal_adc);
       dpe[ch] = cal_adc;
     }
-    Double_t sumpe=std::accumulate(dpe.begin(), dpe.end(), 0);
+    Double_t sumpe=std::accumulate(dpe.begin(), dpe.end(), 0.); // if you set init value as 0 (integer), it does not work correctly
     hsumpe->Fill(sumpe);
     tree->Fill(); 
   }

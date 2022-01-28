@@ -1,4 +1,4 @@
-Last update: Jan 25, 2022
+Last update: Jan 28, 2022
 
 * dac_threshold/
 DAC-ADC threshold calibration. 
@@ -11,5 +11,5 @@ To carry out field flattening of scatterers and obtain the final HV values.
 To carry out field flattening of absorbers and obtain the final HV values.
 
 * muon/
-
+To carry out the energy calibration from muon data.
 

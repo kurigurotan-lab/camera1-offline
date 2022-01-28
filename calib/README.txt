@@ -118,6 +118,3 @@ End loop and write file.
    You can see the tree "tree" with pe (photoelectron) branch, 
    histograms hpe_0, hpe_1,..., hpe_63 (p.e. spectrum for 64 channels of chip 1,2. 0-31 are chip 1, 32-63 are chip 2.), and hsumpe (64 channel sum).
 
-
-
-
