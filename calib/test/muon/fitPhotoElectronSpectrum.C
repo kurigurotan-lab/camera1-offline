@@ -2,7 +2,7 @@
   fitPhotoElectronSpectrum.C  (calib/macro/fitPhotoElectronSpectrum.C)
   author: H. Katagiri (Ibaraki Univ.)
   Generated on Jan 27, 2022
-  Updated on Jan 28
+  Updated on Jan 30
 
   Plot the spectum of each pixel and fit the total spectrum with Landau distribution in order to calibrate the energy. The most probable energy is given by muon simulation with zenith dependence.
 
@@ -11,7 +11,7 @@
   How to use:
 
 (1) execution
-[katagiri@heag05 muon]$ root -b -q 'fitPhotoElectronSpectrum.C ( "20220126_muon.root" )'
+[katagiri@heag05 muon]$ root -b -q 'fitPhotoElectronSpectrum.C ( "20220126_muon.root" )' >& ./fitPhotoElectronSpectrum.log
 
 (2)  check results
 [katagiri@heag05 muon]$ evince fit_pe_spec.pdf &
@@ -130,7 +130,35 @@
      func_tot->SetParNames("Normalization (Landau)","Most probable value","Sigma (Landau)", "Normalization (bkg)","Mean (bkg)","Sigma (bkg)");
 
      //h->Draw();
-     h->Fit(func_tot,"MER");
+     TFitResultPtr res=h->Fit(func_tot,"MERS");
      c1.Print(plot,"pdf");
      c1.Print(plot+"]","pdf");
+
+     // get parmeters 
+     const Double_t *par=res->GetParams();
+     const Double_t *par_err=res->GetErrors();
+     const Double_t mpv=par[1];
+     const Double_t mpv_err=par_err[1];
+     const Double_t sigma=par[2];
+     const Double_t sigma_err=par_err[2];
+     const Double_t ratio = sigma/mpv ;
+     const Double_t ratio_err 
+       = ratio * TMath::Sqrt(
+			     TMath::Power(mpv_err/mpv,2)
+			     + TMath::Power(sigma_err/sigma,2)
+			     ) ;
+     cout << "Sigma/Most probable value = " << ratio << " +- " << ratio_err << endl;
+
+     // statistics
+     /*
+     Double_t chi2=res->Chi2();
+     Int_t ndf=res->Ndf();
+     Double_t pvalue=TMath::Prob(chi2, ndf);
+
+     cout << "Chi square = " << chi2 << endl;
+     cout << "NDF (number of degrees of freedom) = " << ndf << endl;
+     cout << "chi^2/NDF = " << chi2/(Double_t)ndf << endl;
+     cout << "p value = " << pvalue << endl;
+     */
+
    }

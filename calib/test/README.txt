@@ -1,4 +1,7 @@
-Last update: Jan 28, 2022
+Last update: Jan 30, 2022
+
+* easiroc_sample_setup/
+Samples of EASIROC configuration files.
 
 * dac_threshold/
 DAC-ADC threshold calibration. 
