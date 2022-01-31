@@ -3,7 +3,7 @@
   author: H. Katagiri (Ibaraki Univ.)
       originally provided by Open-It
   Ver.: 1.0 (Oct 4, 2021)
-  Update on Jan 27, 2022
+  Update on Jan 31, 2022
 
   Read a raw data of EASIROC, calibrate them (pedestal subtraction and conversion from ADC to photoelectron), and create a ROOT file with a event tree and some quick-look histograms.
 
@@ -58,7 +58,8 @@ const TString TreeName="tree"; // object name of tree
 // for p.e. histrogram. If there is not a calibration file, these parameters may be changed.
 Double_t MaxPe=100.;
 Double_t MinPe=-5.;
-Int_t PeBin=105;
+//Int_t PeBin=105;
+Int_t PeBin=105*10;// too crude for low energy 
 
 //// main
 int main(int argc, char* argv[]) {
@@ -164,15 +165,18 @@ int main(int argc, char* argv[]) {
   if (!ifped.is_open() && !ifcal.is_open()) {
     MaxPe = 4000.;
     MinPe = 0.;
-    PeBin=4000;
+    //    PeBin=4000; // too crude for low energy 
+    PeBin=4000*10; 
   } else if (!ifped.is_open()) {
     MaxPe = 100.;
     MinPe = 0.;
-    PeBin=100;
+    //    PeBin=100;
+    PeBin=100*10;
   } else if (!ifcal.is_open()) {
     MaxPe = 3900.;
     MinPe = -100.;
-    PeBin=4000;
+    //    PeBin=4000;
+    PeBin=4000*10;
   }
   ifped.close();
   ifcal.close();

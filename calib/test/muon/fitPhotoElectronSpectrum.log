@@ -17,24 +17,88 @@ Enclose multiple statements between { }.
 
 Processing fitPhotoElectronSpectrum.C ( "20220126_muon.root" )...
 Info in <TCanvas::Print>: pdf file ./fit_pe_spec.pdf has been created
+Second peak is at 5.35
+Second peak is at 5.25
+Second peak is at 5.35
+Second peak is at 5.15
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.35
+Second peak is at 5.25
+Second peak is at 5.35
+Second peak is at 5.25
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.25
+Second peak is at 5.35
+Second peak is at 5.25
+Second peak is at 5.35
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.35
+Second peak is at 5.25
+Second peak is at 5.35
+Second peak is at 5.15
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.25
+Second peak is at 5.25
+Second peak is at 5.25
+Second peak is at 4.95
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.25
+Second peak is at 5.25
+Second peak is at 5.15
+Second peak is at 5.15
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.25
+Second peak is at 5.15
+Second peak is at 5.15
+Second peak is at 5.25
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.35
+Second peak is at 5.25
+Second peak is at 5.25
+Second peak is at 5.55
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.45
+Second peak is at 5.45
+Second peak is at 5.55
+Second peak is at 5.45
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.35
+Second peak is at 5.35
+Second peak is at 5.15
+Second peak is at 5.15
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.45
+Second peak is at 5.55
+Second peak is at 5.35
+Second peak is at 5.45
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.45
+Second peak is at 5.25
+Second peak is at 5.35
+Second peak is at 5.25
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.45
+Second peak is at 5.35
+Second peak is at 5.25
+Second peak is at 5.35
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.15
+Second peak is at 5.35
+Second peak is at 5.35
+Second peak is at 5.35
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.45
+Second peak is at 5.55
+Second peak is at 5.45
+Second peak is at 5.35
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
+Second peak is at 5.45
+Second peak is at 5.35
+Second peak is at 5.35
+Second peak is at 5.45
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
-Warning: Automatic variable xmin is allocated fitPhotoElectronSpectrum.C:87:
-Warning: Automatic variable xmax is allocated fitPhotoElectronSpectrum.C:88:
+Warning: Automatic variable xmin is allocated fitPhotoElectronSpectrum.C:122:
+Warning: Automatic variable xmax is allocated fitPhotoElectronSpectrum.C:123:
  FCN=59.8851 FROM MINOS     STATUS=SUCCESSFUL     63 CALLS         482 TOTAL
                      EDM=5.20687e-10    STRATEGY= 1      ERROR MATRIX ACCURATE 
   EXT PARAMETER                                   STEP         FIRST   
@@ -42,6 +106,7 @@ Warning: Automatic variable xmax is allocated fitPhotoElectronSpectrum.C:88:
    1  Normalization (Landau)   4.45162e+02   9.30508e+00   6.74629e-05  -7.85659e-04
    2  Most probable value   6.22908e+01   1.13543e+00  -6.63888e-05  -1.27914e-03
    3  Sigma (Landau)   2.24037e+01   1.28414e+00   1.28414e+00  -1.67735e-02
+Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
 Info in <TCanvas::Print>: Current canvas added to pdf file ./fit_pe_spec.pdf
 Sigma/Most probable value = 0.359663 +- 0.0216326

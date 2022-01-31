@@ -2,7 +2,7 @@
   fitPhotoElectronSpectrum.C  (calib/macro/fitPhotoElectronSpectrum.C)
   author: H. Katagiri (Ibaraki Univ.)
   Generated on Jan 27, 2022
-  Updated on Jan 30
+  Updated on Jan 31
 
   Plot the spectum of each pixel and fit the total spectrum with Landau distribution in order to calibrate the energy. The most probable energy is given by muon simulation with zenith dependence.
 
@@ -24,8 +24,6 @@
 #include<cstdlib>
 
   void fitPhotoElectronSpectrum(TString data,  TString plot="./fit_pe_spec.pdf"){
-
-
      // gROOT->SetBatch(kTRUE);
 
      gStyle->SetPadLeftMargin(0.2);
@@ -43,6 +41,14 @@
      Double_t plot_xmin=-10.;
      Double_t plot_xmax=100.;
      const Int_t max_channel=64;
+     // TSpectrum 
+     const Int_t tspectrum_max_npeaks=10;
+     const Double_t tspectrum_sigma=1;
+     const Double_t tspectrum_threshold=0.01;
+     // second peak
+     const Double_t second_peak_xmin=3.;
+     const Double_t second_peak_xmax=10.;
+     TH1D *hsecond=new TH1D("hsecond_peak","Position of second peaks",50,0.,10.);
      for (Int_t ch=0;ch<max_channel;ch++) {
        TString hname = "hpe_"; hname+=ch; // ch=0-63
        TH1F *h= (TH1F *) f->Get(hname);
@@ -60,7 +66,34 @@
        Int_t ipad=ch%4 +1;
        c1.cd(ipad);
        c1.GetPad(ipad)->SetLogy(kTRUE);
+
+       // TSpectrum peak search
+       /*
+	 TSpectrum *s = new TSpectrum(tspectrum_max_npeaks,100);
+	 Int_t nfound = s->Search(h,tspectrum_sigma,"nodraw",tspectrum_threshold);
+	 cout << "Found " << nfound << " candidate peaks to fit. Make sure that the resulting peak positions are correct in the plot." << endl;
+	 TH1 *hb = s->Background(h);
+	 hb->SetLineStyle(2);
+	 hb->Draw("same");
+       */
+       /*
+       TF1 *func=new TF1("f","[0]*TMath::Gaus(x,[1],[2])+[3]*TMath::Gaus(x,[4],[5])+[6]*TMath::Exp(-[7]*x)",0,10.);
+       func->FixParameter(1,0.);
+       func->SetParameter(2,1.);
+
+       func->SetParameter(4,5.);
+       func->SetParameter(5,1.);
+       func->SetParameter(7,1.);
+       func->SetParLimits(7,0.,1.+5);
+       h->Fit(func,"MERS");
+       */
        h->Draw();
+       
+       TH1D *hclone=h->Clone();
+       hclone->GetXaxis()->SetRangeUser(3.,10.);       
+       Double_t second_peak=hclone->GetBinCenter(hclone->GetMaximumBin());
+       cout << "Second peak is at " << second_peak << endl;
+       hsecond->Fill(second_peak);	 
        if (ipad == 4) {
 	 c1.Update();
 	 c1.Print(plot,"pdf");
@@ -72,7 +105,9 @@
      //     c1.Divide(1,1,0.01,0.01);
      plot_xmin=-10.;
      plot_xmax=400.;
+     Int_t nrebin=10;
      TH1F *h=(TH1F *) f->Get("hsumpe");
+     h->Rebin(nrebin);
      TAxis *ax=h->GetXaxis();
      ax->SetTitle("Number of photo electrons");
      ax->SetTitleSize(0.06);
@@ -131,6 +166,22 @@
 
      //h->Draw();
      TFitResultPtr res=h->Fit(func_tot,"MERS");
+     c1.Update();
+     c1.Print(plot,"pdf");
+     
+     // second peak on each histogram
+     h=(TH1F *)hsecond;
+     TAxis *ax=h->GetXaxis();
+     ax->SetTitle("Number of photo electrons");
+     ax->SetTitleSize(0.06);
+     ax->SetLabelSize(0.06);
+     TAxis *ay=h->GetYaxis();
+     ay->SetTitle("Number of events");
+     ay->SetTitleSize(0.06);
+     ay->SetLabelSize(0.06);
+     c1.cd(1);
+     hsecond->Draw();
+     c1.Update();
      c1.Print(plot,"pdf");
      c1.Print(plot+"]","pdf");
 
@@ -160,5 +211,8 @@
      cout << "chi^2/NDF = " << chi2/(Double_t)ndf << endl;
      cout << "p value = " << pvalue << endl;
      */
+
+
+     
 
    }
